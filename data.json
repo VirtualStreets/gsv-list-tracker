@@ -673,7 +673,7 @@
     "code": "BR",
     "svspc": "SV",
     "region": "Pará",
-    "districts": "Belem, Tucurui, Altamira",
+    "districts": "Belem, Tucurui, Altamira,",
     "publish": "No",
     "datestart": "2020-02-01T08:00:00.000Z",
     "dateend": "2020-04-01T07:00:00.000Z"
@@ -713,7 +713,7 @@
     "code": "BR",
     "svspc": "SV",
     "region": "Espirito Santo",
-    "districts": " Vila Velha",
+    "districts": ", Vila Velha,",
     "publish": "No",
     "datestart": "2020-02-01T08:00:00.000Z",
     "dateend": "2020-07-01T07:00:00.000Z"
@@ -733,7 +733,7 @@
     "code": "BR",
     "svspc": "SV",
     "region": "Rio Grande do Norte",
-    "districts": " Parnamirim",
+    "districts": ", Parnamirim",
     "publish": "Yes",
     "datestart": "2020-03-01T08:00:00.000Z",
     "dateend": "2020-09-01T07:00:00.000Z"
@@ -1256,7 +1256,7 @@
     "svspc": "SV",
     "region": "Buenos Aires",
     "districts": "San Isidro, Ezeiza, San Nicolás de los Arroyo",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1266,7 +1266,7 @@
     "svspc": "SV",
     "region": "Catamarca",
     "districts": "Antofagasta de la Sierra, El Peñón",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1276,7 +1276,7 @@
     "svspc": "SV",
     "region": "Chaco",
     "districts": "Sáenz Peña",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1285,7 +1285,7 @@
     "code": "AR",
     "svspc": "SV",
     "region": "Chubut",
-    "districts": "Garayalde, Río Mayo, Alto Río Senguer, Trevelín,",
+    "districts": "Garayalde",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -1296,7 +1296,7 @@
     "svspc": "SV",
     "region": "Córdoba",
     "districts": "San Francisco",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1306,7 +1306,7 @@
     "svspc": "SV",
     "region": "Corrientes",
     "districts": "Esquina",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1316,7 +1316,7 @@
     "svspc": "SV",
     "region": "Entre Rios",
     "districts": "San Salvador",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1326,7 +1326,7 @@
     "svspc": "SV",
     "region": "Formosa",
     "districts": "Fortín Cabo 1° Lugones, San Martín N° 2, Guadalcázar",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1336,7 +1336,7 @@
     "svspc": "SV",
     "region": "Jujuy",
     "districts": "Olaroz Chico, Susques, Pastos Chicos, Catua",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1346,7 +1346,7 @@
     "svspc": "SV",
     "region": "La Pampa",
     "districts": "Realico, El Carancho, Cuchillo Có",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1356,7 +1356,7 @@
     "svspc": "SV",
     "region": "La Rioja",
     "districts": "Alto Jaguel, Villa San José de Vinchina, Villa Castelli, Villa Unión, Guandacol",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1365,7 +1365,7 @@
     "code": "AR",
     "svspc": "SV",
     "region": "Mendoza",
-    "districts": "La Cortadera,",
+    "districts": "La Cortadera",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -1376,7 +1376,7 @@
     "svspc": "SV",
     "region": "Misiones",
     "districts": "25 de Mayo, Santa Ana",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1395,7 +1395,7 @@
     "code": "AR",
     "svspc": "SV",
     "region": "Rio Negro",
-    "districts": "El Caín, Río Colorado, Gral. Conesa,",
+    "districts": "El Caín, Gral. Conesa,",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -1406,7 +1406,7 @@
     "svspc": "SV",
     "region": "Salta",
     "districts": "Santa Rosa de los Pastos Grandes",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1416,7 +1416,7 @@
     "svspc": "SV",
     "region": "San Juan",
     "districts": "Rodeo",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1426,7 +1426,7 @@
     "svspc": "SV",
     "region": "San Luis",
     "districts": "Quines",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1435,8 +1435,8 @@
     "code": "AR",
     "svspc": "SV",
     "region": "Santa Cruz",
-    "districts": "Caleta Olivia, , El Calafate, Jaramillo, Las Heras, Perito Moreno, , , Río Gallegos",
-    "publish": "No",
+    "districts": "Caleta Olivia, El Calafate, Jaramillo, Río Gallegos",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1446,7 +1446,7 @@
     "svspc": "SV",
     "region": "Santa Fe",
     "districts": "Rosario",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1456,7 +1456,7 @@
     "svspc": "SV",
     "region": "Santiago del Estero",
     "districts": "Los Juries",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1465,7 +1465,7 @@
     "code": "AR",
     "svspc": "SV",
     "region": "Tierra del Fuego",
-    "districts": " Río Grande, Ushuaia",
+    "districts": "Río Grande, Ushuaia",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -1476,7 +1476,7 @@
     "svspc": "SV",
     "region": "Tucumán",
     "districts": "La Cocha, Taco Ralo",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1786,7 +1786,7 @@
     "svspc": "SV",
     "region": "Bahia",
     "districts": "Santa Helena de Minas, Umburaninha",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1796,7 +1796,7 @@
     "svspc": "SV",
     "region": "Ceará",
     "districts": "Antonina do Norte,Juazeiro do Norte",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1806,7 +1806,7 @@
     "svspc": "SV",
     "region": "Alagoas",
     "districts": "Ipojuca,Barreiros",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1816,7 +1816,7 @@
     "svspc": "SV",
     "region": "Distrito Federal",
     "districts": "Brasilia",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1826,7 +1826,7 @@
     "svspc": "SV",
     "region": "Goias",
     "districts": "Cocalzinho de Goiás,Niquelandia",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1836,7 +1836,7 @@
     "svspc": "SV",
     "region": "Espírito Santo",
     "districts": "Guaçuí,Linhares",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1846,7 +1846,7 @@
     "svspc": "SV",
     "region": "Goiás",
     "districts": "Combinado",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1855,7 +1855,7 @@
     "code": "BR",
     "svspc": "SV",
     "region": "Maranhão",
-    "districts": "Bacabal,Caxias,Guimarães,Itaipava do Grajaú,Jatobá,Lagoa do Mato,Sucupira do Riachão",
+    "districts": "Guimarães,Itaipava do Grajaú,Jatobá",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -1876,7 +1876,7 @@
     "svspc": "SV",
     "region": "Mato Grosso do Sul",
     "districts": "Chapadão do Sul",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1895,7 +1895,7 @@
     "code": "BR",
     "svspc": "SV",
     "region": "Pará",
-    "districts": "Abaetetuba,Castanhal,Itaituba,Jacareacanga,Moju,Nova Esperança do Piriáe,Vigia",
+    "districts": "Castanhal, Jacareacanga, Vigia",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -1906,7 +1906,7 @@
     "svspc": "SV",
     "region": "Paraíba",
     "districts": "Catolé do Rocha",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1915,7 +1915,7 @@
     "code": "BR",
     "svspc": "SV",
     "region": "Paraiba",
-    "districts": "Patos,Juazeirinho",
+    "districts": "Juazeirinho",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -1926,7 +1926,7 @@
     "svspc": "SV",
     "region": "Paraná",
     "districts": "Paranaguá",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1945,7 +1945,7 @@
     "code": "BR",
     "svspc": "SV",
     "region": "Piauí",
-    "districts": "Bom Princípio do Piauí,Boqueirão do Piauí,Campo Grande,Campo Maior,Floriano,Parnaíba,Pedro II,Pedro Laurentino,Pimenteiras,Piracuruca,Piripiri,Queimada Nova,São José do Peixe,Tianguá,Viçosa do Ceará",
+    "districts": "Boqueirão do Piauí,,Campo Maior,Floriano,,Pedro II,Pedro Laurentino,Pimenteiras,Piracuruca,Piripiri,Queimada Nova,,Tianguá,Viçosa do Ceará",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -1955,7 +1955,7 @@
     "code": "BR",
     "svspc": "SV",
     "region": "Rio de Janeiro",
-    "districts": "Duque de Caxias,Itaperuna,Magé,Nova Friburgo,Nova Iguaçu,Rio de Janeiro",
+    "districts": "Duque de Caxias,,Magé,Nova Friburgo,Nova Iguaçu",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -1966,7 +1966,7 @@
     "svspc": "SV",
     "region": "Rio Grande do Norte",
     "districts": "Passa e Fica",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1976,7 +1976,7 @@
     "svspc": "SV",
     "region": "Rio Grande do Sul",
     "districts": "Uruguaiana",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -1996,7 +1996,7 @@
     "svspc": "SV",
     "region": "Roraima",
     "districts": "Boa Vista",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2005,7 +2005,7 @@
     "code": "BR",
     "svspc": "SV",
     "region": "Santa Catarina",
-    "districts": "Brusque,Itajaí",
+    "districts": "Brusque",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -2196,7 +2196,7 @@
     "svspc": "SV",
     "region": "Tarapacá",
     "districts": "Pachica",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2206,7 +2206,7 @@
     "svspc": "SV",
     "region": "Antofagasta",
     "districts": "Antofagasta, Tacopilla",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2216,7 +2216,7 @@
     "svspc": "SV",
     "region": "Atacama",
     "districts": "Vallenar",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2236,7 +2236,7 @@
     "svspc": "SV",
     "region": "Valparaíso",
     "districts": "San Antonio",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2256,7 +2256,7 @@
     "svspc": "SV",
     "region": "O'Higgins",
     "districts": "Rancagua",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2265,7 +2265,7 @@
     "code": "CL",
     "svspc": "SV",
     "region": "Maule",
-    "districts": "Maule, Curicó",
+    "districts": "Maule",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -2276,7 +2276,7 @@
     "svspc": "SV",
     "region": "Ñuble",
     "districts": "Itata",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2286,7 +2286,7 @@
     "svspc": "SV",
     "region": "Bio Bio",
     "districts": "Los Angeles",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2306,7 +2306,7 @@
     "svspc": "SV",
     "region": "Los Rios",
     "districts": "Osorno",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2526,7 +2526,7 @@
     "svspc": "SV",
     "region": "Amazonas",
     "districts": "Leticia",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2536,7 +2536,7 @@
     "svspc": "SV",
     "region": "Antioquia",
     "districts": "Antioquia",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2546,7 +2546,7 @@
     "svspc": "SV",
     "region": "Arauca",
     "districts": "Arauca",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2566,7 +2566,7 @@
     "svspc": "SV",
     "region": "Bogota",
     "districts": "Bogota",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2576,7 +2576,7 @@
     "svspc": "SV",
     "region": "Bolivar",
     "districts": "Bolivar",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2586,7 +2586,7 @@
     "svspc": "SV",
     "region": "Boyacá",
     "districts": "Boyacá",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2596,7 +2596,7 @@
     "svspc": "SV",
     "region": "Caldas",
     "districts": "Caldas",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2616,7 +2616,7 @@
     "svspc": "SV",
     "region": "Casanare",
     "districts": "Pore, Yopal",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2626,7 +2626,7 @@
     "svspc": "SV",
     "region": "Cauca",
     "districts": "Cauca",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2636,7 +2636,7 @@
     "svspc": "SV",
     "region": "Cesar",
     "districts": "Cesar",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2646,7 +2646,7 @@
     "svspc": "SV",
     "region": "Chocó",
     "districts": "Chocó",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2656,7 +2656,7 @@
     "svspc": "SV",
     "region": "Córdoba",
     "districts": "Córdoba",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2666,7 +2666,7 @@
     "svspc": "SV",
     "region": "Cundinamarca",
     "districts": "Cundinamarca",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2695,7 +2695,7 @@
     "code": "CO",
     "svspc": "SV",
     "region": "Huila",
-    "districts": "Neiva,",
+    "districts": "Neiva",
     "publish": "Yes",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -2706,7 +2706,7 @@
     "svspc": "SV",
     "region": "La Guajira",
     "districts": "Fonseca",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2716,7 +2716,7 @@
     "svspc": "SV",
     "region": "Magdalena",
     "districts": "Santa Marta, Mamatoco",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2726,7 +2726,7 @@
     "svspc": "SV",
     "region": "Meta",
     "districts": "Altamira",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2756,7 +2756,7 @@
     "svspc": "SV",
     "region": "Putumayo",
     "districts": "Manizales, Pereira",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2765,8 +2765,8 @@
     "code": "CO",
     "svspc": "SV",
     "region": "Quindío",
-    "districts": "Manizales, Pereira",
-    "publish": "Yes",
+    "districts": "Pereira",
+    "publish": "No",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2776,7 +2776,7 @@
     "svspc": "SV",
     "region": "Risaralda",
     "districts": "Manizales, Pereira",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2786,7 +2786,7 @@
     "svspc": "SV",
     "region": "San Andres y Providencia",
     "districts": "San Andres y Providencia",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2816,7 +2816,7 @@
     "svspc": "SV",
     "region": "Tolima",
     "districts": "Tolima",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2826,7 +2826,7 @@
     "svspc": "SV",
     "region": "Valle del Cauca",
     "districts": "Valle del Cauca",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2836,7 +2836,7 @@
     "svspc": "SV",
     "region": "Vaupés",
     "districts": "Vaupés",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2025-12-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2856,7 +2856,7 @@
     "svspc": "SV",
     "region": "Aguascalientes",
     "districts": "Aguascalientes, Jesus Maria",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2886,7 +2886,7 @@
     "svspc": "SV",
     "region": "Campeche",
     "districts": "Campeche",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2896,7 +2896,7 @@
     "svspc": "SV",
     "region": "Chiapas",
     "districts": "Frontera Comalapa",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2926,7 +2926,7 @@
     "svspc": "SV",
     "region": "Coahuila",
     "districts": "Ciudad Acuña",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2936,7 +2936,7 @@
     "svspc": "SV",
     "region": "Colima",
     "districts": "Suchitlán",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2975,8 +2975,8 @@
     "code": "MX",
     "svspc": "SV",
     "region": "Guerrero",
-    "districts": "Chilapa de Alvarez Zumpango del Rio",
-    "publish": "Yes",
+    "districts": "Chilapa de Alvarez, Zumpango del Rio",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -2986,7 +2986,7 @@
     "svspc": "SV",
     "region": "Hidalgo",
     "districts": "Pachuca",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3005,7 +3005,7 @@
     "code": "MX",
     "svspc": "SV",
     "region": "Michoacán",
-    "districts": " Zacapu",
+    "districts": "Zacapu",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -3015,7 +3015,7 @@
     "code": "MX",
     "svspc": "SV",
     "region": "Morelos",
-    "districts": " Yecapixtla",
+    "districts": "Yecapixtla",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -3036,7 +3036,7 @@
     "svspc": "SV",
     "region": "Nuevo León",
     "districts": "Colombia",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3046,7 +3046,7 @@
     "svspc": "SV",
     "region": "Oaxaca",
     "districts": "Putla Villa de Guerrero",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3076,7 +3076,7 @@
     "svspc": "SV",
     "region": "Quintana Roo",
     "districts": "Puerto Morelos",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3125,7 +3125,7 @@
     "code": "MX",
     "svspc": "SV",
     "region": "Tamaulipas",
-    "districts": "Barretán, , Nuevo Laredo, Reynosa, Soto la Marina,",
+    "districts": "Barretán, Nuevo Laredo, Reynosa, Soto la Marina,",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -3135,8 +3135,8 @@
     "code": "MX",
     "svspc": "SV",
     "region": "Tlaxcala",
-    "districts": "Santa Ana Chiautempan,",
-    "publish": "Yes",
+    "districts": "Santa Ana Chiautempan",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3355,7 +3355,7 @@
     "svspc": "SV",
     "region": "Amazonas",
     "districts": "Pedro Ruiz, Pomacochas",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3365,7 +3365,7 @@
     "svspc": "SV",
     "region": "Ancash",
     "districts": "Carhuaz, Huaraz, Recuay",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3385,7 +3385,7 @@
     "svspc": "SV",
     "region": "Arequipa",
     "districts": "Mollendo",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3395,7 +3395,7 @@
     "svspc": "SV",
     "region": "Ayacucho",
     "districts": "Peru",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3405,7 +3405,7 @@
     "svspc": "SV",
     "region": "Chiclayo",
     "districts": "Pimentel, San Jose",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3415,7 +3415,7 @@
     "svspc": "SV",
     "region": "Barranca",
     "districts": "Ocros",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3425,7 +3425,7 @@
     "svspc": "SV",
     "region": "Cajamarca",
     "districts": "Cajabamba ,Cauday",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3445,7 +3445,7 @@
     "svspc": "SV",
     "region": "Junin",
     "districts": "Junin",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3455,7 +3455,7 @@
     "svspc": "SV",
     "region": "La Libertad",
     "districts": "Huamachuco",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3465,7 +3465,7 @@
     "svspc": "SV",
     "region": "Lambayeque",
     "districts": "Lambayeque",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3495,7 +3495,7 @@
     "svspc": "SV",
     "region": "San Martin",
     "districts": "Moyobamba, Nueva Cajamarca, Rioja, Soritor",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -3947,7 +3947,7 @@
     "svspc": "SV",
     "region": "Central Bohemian",
     "districts": "Prague, Mělník, Benesov, Příbram, Kladno, Kutná Hora, Rakovnik,Mladá Boleslav, Nymburk, Kolín, Beroun",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -3957,7 +3957,7 @@
     "svspc": "SV",
     "region": "South Bohemian",
     "districts": "Český Krumlov, Kaplice, Lipno nad Vltavou",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -3967,7 +3967,7 @@
     "svspc": "SV",
     "region": "Plzeň",
     "districts": "Domažlice, Klatovy, Holýšov, Horšovský Týn, Přeštice",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -3977,7 +3977,7 @@
     "svspc": "SV",
     "region": "Karlovy Vary",
     "districts": "Karlovy Vary, Cheb, Sokolov, Jáchymov",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -3987,7 +3987,7 @@
     "svspc": "SV",
     "region": "Ústí nad Labem",
     "districts": "Ústí nad Labem, Louny, Děčín, Most, Litoměřice",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -3997,7 +3997,7 @@
     "svspc": "SV",
     "region": "Liberec",
     "districts": "Harrachov, Rokytnice nad Jizerou",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4007,7 +4007,7 @@
     "svspc": "SV",
     "region": "Hradec Králové",
     "districts": "Rychnov Nad Kněžnou, Dvůr Králové nad Labem,",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-06-09T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4037,7 +4037,7 @@
     "svspc": "SV",
     "region": "South Moravian",
     "districts": "Blansko, Znojmo, Chvalovice",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4047,7 +4047,7 @@
     "svspc": "SV",
     "region": "Olomouc",
     "districts": "Olomouc, Prostějov, Jeseník, Přerov, Šumperk",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4057,7 +4057,7 @@
     "svspc": "SV",
     "region": "Zlín",
     "districts": "Zlín, Uherské Hradiště, Kroměříž, Vsetín",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4067,7 +4067,7 @@
     "svspc": "SV",
     "region": "Moravian-Silesian",
     "districts": "Ostrava, Frýdek-Místek, Nový Jičín, Bruntál, Karviná, Opava",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4079,7 +4079,7 @@
     "districts": "Hillerød, Copenhagen, Frederiksberg, Albertslund, Ballerup, Brøndby, Gentofte, Gladsaxe, Glostrup, Herlev, Hvidovre, Høje-Taastrup, Ishøj, Lyngby-Taarbæk, Rødovre, Vallensbæk.",
     "publish": "Yes",
     "datestart": "2026-04-01T07:00:00.000Z",
-    "dateend": "2026-10-30T07:00:00.000Z"
+    "dateend": "2026-12-01T08:00:00.000Z"
   },
   {
     "country": "Denmark",
@@ -4089,7 +4089,7 @@
     "districts": "Aarhus, Favrskov, Hedensted, Herning, Holstebro, Horsens, Ikast-Brande, Lemvig, Norddjurs, Odder, Randers, Ringkøbing-Skjern, Samsø, Silkeborg, Skanderborg, Skive, Struer, Syddjurs, Viborg.",
     "publish": "Yes",
     "datestart": "2026-04-01T07:00:00.000Z",
-    "dateend": "2026-10-30T07:00:00.000Z"
+    "dateend": "2026-12-01T08:00:00.000Z"
   },
   {
     "country": "Denmark",
@@ -4099,7 +4099,7 @@
     "districts": "Aars, Støvring, Hobro, Aalborg, Brønderslev, Frederikshavn, Hjørring, Jammerbugt, Læsø, Mariagerfjord, Morsø, Rebild, Thisted, Vesthimmerland",
     "publish": "Yes",
     "datestart": "2026-04-01T07:00:00.000Z",
-    "dateend": "2026-10-30T07:00:00.000Z"
+    "dateend": "2026-12-01T08:00:00.000Z"
   },
   {
     "country": "Denmark",
@@ -4109,7 +4109,7 @@
     "districts": "Ribe, Lugumkloster, Assens, Billund, Esbjerg, Fanø, Fredericia, Haderslev, Kerteminde, Kolding, Langeland, Middelfart, Nordfyn, Nyborg, Odense, Svendborg, Sønderborg, Tønder, Varde, Vejen, Vejle, Ærø.",
     "publish": "Yes",
     "datestart": "2026-04-01T07:00:00.000Z",
-    "dateend": "2026-10-30T07:00:00.000Z"
+    "dateend": "2026-12-01T08:00:00.000Z"
   },
   {
     "country": "Denmark",
@@ -4119,7 +4119,7 @@
     "districts": "Faxe, Greve, Guldborgsund, Holbæk, Kalundborg, Køge, Lejre, Lolland, Næstved, Odsherred, Ringsted, Roskilde, Slagelse, Solrød, Sorø, Stevns, Vordingborg.",
     "publish": "Yes",
     "datestart": "2026-04-01T07:00:00.000Z",
-    "dateend": "2026-10-30T07:00:00.000Z"
+    "dateend": "2026-12-01T08:00:00.000Z"
   },
   {
     "country": "Ecuador",
@@ -4145,7 +4145,7 @@
     "svspc": "SV",
     "region": "Comunidad de Madrid",
     "districts": "Madrid, Alcalá de Henares, Alcobendas, Alcorcón, Aranjuez, Arganda del Rey, Collado Villalba, Colmenar Viejo, Coslada, Fuenlabrada, Getafe, Leganés, Majadahonda, Móstoles, Navalcarnero, Parla, San Lorenzo de El Escorial, Torrejón de Ardoz, Torrelaguna, Valdemoro and Valdaracete",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4155,7 +4155,7 @@
     "svspc": "SV",
     "region": "Cataluña",
     "districts": "Barcelona, Terragona, Badalona, Terrassa, Mataró, Palamós, Leída, Girona, Figueres, Manresa, Reus, Balaguer, Vic, Tárrega, Mollerussa, Amposta, Lloret de mar",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4165,7 +4165,7 @@
     "svspc": "SV",
     "region": "Andalucía",
     "districts": "Sevilla, Cádiz, Málaga, Algeciras, Ceuta, Granada, Cordoba, Almeria, Roquetas de mar, Jeres de la frontera, Huelva, Dos hermanas, Antequera, Lucena, Montilla",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4175,7 +4175,7 @@
     "svspc": "SV",
     "region": "Melilla",
     "districts": "Melilla",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4185,7 +4185,7 @@
     "svspc": "SV",
     "region": "Comunidad Valenciana",
     "districts": "Castellón, Valencia, Alicante, Elche, Caudete, Villena, Sagunto, Alzira, Gandía, Denia, Calp, Benidorm, Torrevieja",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4195,7 +4195,7 @@
     "svspc": "SV",
     "region": "Galicia",
     "districts": "La Coruña, Lugo, Pontevedra, Orense, Vigo, Foz, O Barco, Santiago de Compostela, Vilalba, O Poriño, Chantada",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4205,7 +4205,7 @@
     "svspc": "SV",
     "region": "Principado de Asturias",
     "districts": "Asturias, Gijon, Oviedo, Aviles, Llanes",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4215,7 +4215,7 @@
     "svspc": "SV",
     "region": "Cantabria",
     "districts": "Santander, Torrelavega, San Vicente de la barquera, Laredo, Santoña, Reinosa",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4225,7 +4225,7 @@
     "svspc": "SV",
     "region": "País Vasco",
     "districts": "Bilbao, San Sebastian, Zarautz, Getxo, Vitoria-Gasteiz, Amurillo, Arrasate, Bergara, Tolosa",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4235,7 +4235,7 @@
     "svspc": "SV",
     "region": "Comunidad Foral de Navarra",
     "districts": "Navarra, Pamplona, Isaba, Alfaro, Tudela",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4245,7 +4245,7 @@
     "svspc": "SV",
     "region": "Islas Canarias",
     "districts": "Santa Cruz de Tenerife, Lanzarote, Fuerteventura, Arrecife, El Golfo, Puerto de Rosario, Morro Jable, Jandia, Telde, Maspalomas, Gáldar",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4255,7 +4255,7 @@
     "svspc": "SV",
     "region": "La Rioja",
     "districts": "La Rioja, Logroño, Nájera, Arnedo, Calahorra,",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4265,7 +4265,7 @@
     "svspc": "SV",
     "region": "Aragón",
     "districts": "Huesca, Zaragoza, Teruel, Calatayud, Barbastro, Binéfar,",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4275,7 +4275,7 @@
     "svspc": "SV",
     "region": "Castilla y León",
     "districts": "Burgos, Leon, Salamanca, Valladolid, Palencia, Soria, León, Sahagún, Segovia, Béjar",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4285,7 +4285,7 @@
     "svspc": "SV",
     "region": "Castilla la Mancha",
     "districts": "Albacete, Ciudad real, Toledo, Manzanares, Valdepeñas, Madridejos, Villarobledos, Hellín, Almansa",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4295,7 +4295,7 @@
     "svspc": "SV",
     "region": "Extremadura",
     "districts": "Cáceres, Badajoz, Plasencia, Navalmoral de la Mata, Trujillo, Montijo, Olivenza, Jerez de los caballeros, Zafra, Villafranca de los barros, Mérida, Miajadas, Guadalupe, Alcantara, Hervás, Arroyo de la luz",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4305,7 +4305,7 @@
     "svspc": "SV",
     "region": "Región de Murcia",
     "districts": "Murcia, Mazarrón, Cartagena, Burras, Albox",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4315,7 +4315,7 @@
     "svspc": "SV",
     "region": "Islas Baleares",
     "districts": "Mallorca, Palma, Campos, Llucmajor, Calviá, Alaró, Palma de nova",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-01-16T08:00:00.000Z",
     "dateend": "2026-11-01T07:00:00.000Z"
   },
@@ -4325,7 +4325,7 @@
     "svspc": "SV",
     "region": "Harju",
     "districts": "Tallinn, Keila, Maardu, Paldiski, Saue, Laagri, Harku, Viimsi, Jõelähtme, Kiili, Haapsalu",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4335,7 +4335,7 @@
     "svspc": "SV",
     "region": "Hiiu",
     "districts": "Kärdla, Kõrgessaare, Käina, Emmaste, Pühalepa, Kõpu, Suuremõisa, Tärkma, Salme",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4345,7 +4345,7 @@
     "svspc": "SV",
     "region": "Ida-Viru",
     "districts": "Rakvere, Kiviõli, Tapa, Püssi, Aseri, Kunda, Maidla, Sonda, Lüganuse, Rägavere",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4355,7 +4355,7 @@
     "svspc": "SV",
     "region": "Järva",
     "districts": "Paide, Türi, Koeru, Paide vald, Järva-Jaani, Roosna-Alliku, Kareda, Ambla, Albu, Väätsa, Türi vald, Järva-Madise, Koigi, Kabala, Imavere",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4365,7 +4365,7 @@
     "svspc": "SV",
     "region": "Jõgeva",
     "districts": "Jõgeva, Põltsamaa, Pajusi, Puurmani, Laiuse",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4375,7 +4375,7 @@
     "svspc": "SV",
     "region": "Lääne",
     "districts": "Haapsalu, Haapsalu vald, Lihula, Taebla, Vormsi, Ridala, Nõva, Martna, Kullamaa, Noarootsi, Lääne-Nigula, Oru, Risti, Kõmsi, Palivere, Uuemõisa",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4385,7 +4385,7 @@
     "svspc": "SV",
     "region": "Võru",
     "districts": "Rääptsova, Räpina, Vana-Vastseliina, Värska, Orava",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4395,7 +4395,7 @@
     "svspc": "SV",
     "region": "Lääne-Viru",
     "districts": "Rakvere, Tamsalu, Viru-Nigula, Vinni, Kadrina, Sõmeru, Laekvere, Roosna-Alliku",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4405,7 +4405,7 @@
     "svspc": "SV",
     "region": "Pärnu",
     "districts": "Pärnu, Sindi, Pärnu-Jaagupi, Paikuse, Audru, Tõstamaa, Lavassaare, Tootsi, Vändra, Saarde, Are, Koonga, Kihnu, Häädemeeste, Varbla, Tahkuranna, Audru vald, Tori, Tori vald, Surju",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4415,7 +4415,7 @@
     "svspc": "SV",
     "region": "Põlva",
     "districts": "Põlva, Rosma, Taevaskoja, Krootuse",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4425,7 +4425,7 @@
     "svspc": "SV",
     "region": "Rapla",
     "districts": "Rapla, Valtu, Kehtna, Kohila, Märjamaa, Järvakandi, Pärnu-Jaagupi",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4435,7 +4435,7 @@
     "svspc": "SV",
     "region": "Saare",
     "districts": "Kuressaare",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4445,7 +4445,7 @@
     "svspc": "SV",
     "region": "Tartu",
     "districts": "Tartu",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4455,7 +4455,7 @@
     "svspc": "SV",
     "region": "Valga",
     "districts": "Valga",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4465,7 +4465,7 @@
     "svspc": "SV",
     "region": "Viljandi",
     "districts": "Viljandi",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -4793,7 +4793,7 @@
     "districts": "Oberfranken, Mittelfranken, UnteAichach-Friedberg, Altötting, Amberg, Amberg-Sulzbach, Ansbach, Aschaffenburg, Augsburg, Bad Kissingen, Bad Tölz-Wolfratshausen, Bamberg, Bayreuth, Berchtesgadener, Land Cham, Coburg, Dachau, Deggendorf, Dillingen, Dingolfing-Landau, Donau-Ries, Ebersberg, Eichstätt, Erding, Erlangen, Erlangen-Höchstadt, Forchheim, Freising, Freyung-Grafenau, Fürstenfeldbruck, Fürth, Garmisch-Partenkirchen, Günzburg, Haßberge, Hof, Ingolstadt, Kaufbeuren, Kelheim, Kempten, Kitzingen, Kronach, Kulmbach, Landsberg, Landshut, Lichtenfels Lindau, Main-Spessart, Memmingen, Miesbach, Miltenberg, Mühldorf, Munich Munich (München), Neu-Ulm, Neuburg-Schrobenhausen, Neumarkt, Neustadt (Aisch)-Bad Windsheim, Neustadt an der Waldnaab, Nuremberg (Nürnberg),Nürnberger Land, Oberallgäu, Ostallgäu, Passau, Pfaffenhofen, Regen, Regensburg, Rhön-Grabfeld, Rosenheim, Roth, Rottal-Inn, Schwabach, Schwandorf, Schweinfurt, Starnberg, Straubing, Straubing-Bogen, Tirschenreuth, Traunstein, Unterallgäu, Weiden in der Oberpfalz, Weilheim-Schongau, Weißenburg-Gunzenhausen, Wunsiedel, Würzburgrfranken, Schwaben, Oberpfalz, Oberbayern, Niederbayern",
     "publish": "Yes",
     "datestart": "2026-01-01T08:00:00.000Z",
-    "dateend": "2026-10-30T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4803,7 +4803,7 @@
     "districts": "Berlin",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4813,7 +4813,7 @@
     "districts": "Barnim, Brandenburg an der Havel, Cottbus, Dahme-Spreewald, Elbe-Elster, Frankfurt an der Oder, Havelland, Märkisch-Oderland, Oberhavel, Oberspreewald-Lausitz, Oder-Spree, Ostprignitz-Ruppin, Potsdam, Potsdam-Mittelmark, Prignitz, Spree-Neiße, Teltow-Fläming, Uckermark",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4823,7 +4823,7 @@
     "districts": "Bremen, Bremerhaven",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4833,7 +4833,7 @@
     "districts": "Hamburg",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4843,7 +4843,7 @@
     "districts": "Bergstraße, Darmstadt, Darmstadt-Dieburg, Frankfurt am Main, Fulda, Gießen, Groß-Gerau, Hersfeld-Rotenburg, Hochtaunuskreis, Kassel, Lahn-Dill-Kreis, Limburg-Weilburg, Main-Kinzig-Kreis, Main-Taunus-Kreis, Marburg-Biedenkopf Odenwaldkreis, Offenbach, Offenbach am Main, Rheingau-Taunus-Kreis, Schwalm-Eder-Kreis, Vogelsbergkreis, Waldeck-Frankenberg, Werra-Meißner-Kreis, Wetteraukreis, Wiesbaden",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4853,7 +4853,7 @@
     "districts": "Ammerland, Aurich, Braunschweig, Celle, Cloppenburg, Cuxhaven, Delmenhorst, Diepholz, Emden, Emsland, Friesland, Gifhorn, Goslar, Göttingen, Grafschaft, Bentheim, Hameln-Pyrmont (Hameln-Pyrmont), Hanover, Hanover (Hannover), Harburg, Heidekreis, Helmstedt, Hildesheim, Holzminden, Leer, Lüchow-Dannenberg, Lüneburg, Nienburg, Northeim, Oldenburg, Osnabrück, Osterholz, Peine, Rotenburg, Salzgitter, Schaumburg, Stade, Uelzen, Vechta, Verden, Wesermarsch, Wilhelmshaven, Wittmund, Wolfenbüttel, Wolfsburg",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4863,7 +4863,7 @@
     "districts": "Ludwigslust-Parchim, Mecklenburgische, Seenplatte, Nordwestmecklenburg, Rostock, Schwerin, Vorpommern-Greifswald, Vorpommern-Rügen",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4873,7 +4873,7 @@
     "districts": "Aachen, Bielefeld, Bochum, Bonn, Borken, Bottrop, Cleves (Kleve), Coesfeld ,Cologne (Köln), Dortmund, Duisburg, Düren, Düsseldorf, Ennepe-Ruhr-Kreis, Essen, Euskirchen, Gelsenkirchen, Gütersloh, Hagen,Hamm, Heinsberg, Herford, Herne, Hochsauerlandkreis, Höxter, Krefeld, Leverkusen, Lippe, Märkischer Kreis, Mettmann, Minden-Lübbecke, Mönchengladbach, Mülheim, an der Ruhr, Münster, Oberbergischer, Kreis, Oberhausen, Olpe, Paderborn, Recklinghausen, Remscheid ,Rhein-Erft-Kreis, Rhein-Kreis, Neuss, Rhein-Sieg-Kreis, Rheinisch-Bergischer Kreis, Siegen-Wittgenstein, Soest, Solingen Steinfurt, Unna, Viersen, Warendorf, Wesel, Wuppertal",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4883,7 +4883,7 @@
     "districts": "Ahrweiler, Altenkirchen, Alzey-Worms,Bad Dürkheim, Bad Kreuznach, Bernkastel-Wittlich, Birkenfeld, Bitburg-Prüm, Cochem-Zell,Donnersbergkreis, Frankenthal (Pfalz), Germersheim, Kaiserslautern, Koblenz, Kusel, Landau in der Pfalz, Ludwigshafen am Rhein, Mainz, Mainz-Bingen, Mayen-Koblenz, Neuwied, Pirmasens, Rhein-Hunsrück-Kreis, Rhein-Lahn-Kreis, Rhein-Pfalz-Kreis, Speyer, Südliche Weinstraße, Südwestpfalz, Trier, Trier-Saarburg, Vulkaneifel, Westerwaldkreis, Worms, Zweibrücken",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4893,7 +4893,7 @@
     "districts": "Merzig-Wadern, Neunkirchen, Saarbrücken, Saarlouis, Saarpfalz-Kreis, Sankt Wendel",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4903,7 +4903,7 @@
     "districts": "Bautzen, Erzgebirgskreis, Görlitz, Leipzig, Meißen, Mittelsachsen, Nordsachsen, Sächsische Schweiz-Osterzgebirge, Vogtlandkreis, Zwickau, Dresden, Chemnitz",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4913,7 +4913,7 @@
     "districts": "Altmarkkreis Salzwedel, Anhalt-Bitterfeld, Börde, Burgenlandkreis, Harz, Jerichower Land, Mansfeld-Südharz, Saalekreis, Salzlandkreis, Stendal, Wittenberg, Dessau-Roßlau, Halle, Magdeburg",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4923,7 +4923,7 @@
     "districts": "Dithmarschen, Lauenburg, Nordfriesland, Ostholstein, Pinneberg, Plön, Rendsburg-Eckernförde, Schleswig-Flensburg, Segeberg, Steinburg, Kiel, Stormarn, Lubeck, Flensburg, Neumünster",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4933,7 +4933,7 @@
     "districts": "Altenburger, Land Eichsfeld, Erfurt, Gera, Gotha ,Greiz, Hildburghausen, Ilm-Kreis, Jena, Kyffhäuserkreis, Nordhausen, Saale-Holzland-Kreis, Saale-Orla-Kreis, Saalfeld-Rudolstadt, Schmalkalden-Meiningen, ,Sömmerda, Sonneberg, Suhl, Unstrut-Hainich-Kreis, Wartburgkreis, Weimar, Weimarer Land",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Germany",
@@ -4943,7 +4943,7 @@
     "districts": "Alb-Donau-Kreis, Baden-Baden, Biberach, Böblingen, Bodenseekreis, Breisgau-Hochschwarzwald, Calw, Emmendingen, Enzkreis, Esslingen, Freiburg im Breisgau ,Freudenstadt, Göppingen, Heidelberg, Heidenheim, Heilbronn, Hohenlohe, Karlsruhe, Konstanz, Lörrach, Ludwigsburg, Main-Tauber-Kreis, Mannheim, Neckar-Odenwald-Kreis, Ortenaukreis, Ostalbkreis, Pforzheim, Rastatt, Ravensburg, Rems-Murr-Kreis, Reutlingen, Rhein-Neckar-Kreis, Rottweil, Schwäbisch, Hall, Schwarzwald-Baar-Kreis, Sigmaringen, Stuttgart, Tübingen, Tuttlingen, Ulm, Waldshut, Zollernalbkreis",
     "publish": "Yes",
     "datestart": "2026-02-26T08:00:00.000Z",
-    "dateend": "2026-10-01T07:00:00.000Z"
+    "dateend": "2027-06-01T07:00:00.000Z"
   },
   {
     "country": "Gibraltar",
@@ -5119,7 +5119,7 @@
     "svspc": "SV",
     "region": "Biograd na Moru",
     "districts": "Šibenik-Knin County , Zadar County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5129,7 +5129,7 @@
     "svspc": "SV",
     "region": "Bjelovar-Bilogora",
     "districts": "Bjelovar, Daruvar, Čazma, Garešnica",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5139,7 +5139,7 @@
     "svspc": "SV",
     "region": "Blato",
     "districts": "Dubrovnik-Neretva, Split-Dalmatia",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5149,7 +5149,7 @@
     "svspc": "SV",
     "region": "Brezovo Polje, Hrvaška",
     "districts": "Sisak-Moslavina",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5159,7 +5159,7 @@
     "svspc": "SV",
     "region": "Comuna Brinje, Lika-Senj",
     "districts": "Lika-Senj",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5169,7 +5169,7 @@
     "svspc": "SV",
     "region": "Drežnica, Ogulin",
     "districts": "Primorje-Gorski Kotar",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5179,7 +5179,7 @@
     "svspc": "SV",
     "region": "Drežnik Grad",
     "districts": "Lika-Senj , Primorje-Gorski Kotar, Lika-Senj",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5189,7 +5189,7 @@
     "svspc": "SV",
     "region": "Drniš",
     "districts": "Šibenik-Knin",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5199,7 +5199,7 @@
     "svspc": "SV",
     "region": "Dubrovnik",
     "districts": "Dubrovnik-Neretva, Split-Dalmatia",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5209,7 +5209,7 @@
     "svspc": "SV",
     "region": "Glina",
     "districts": "Sisak-Moslavina",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5219,7 +5219,7 @@
     "svspc": "SV",
     "region": "Gospić",
     "districts": "Lika-Senj County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5229,7 +5229,7 @@
     "svspc": "SV",
     "region": "Goveđari",
     "districts": "Dubrovnik-Neretva",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5239,7 +5239,7 @@
     "svspc": "SV",
     "region": "Gračac",
     "districts": "Lika-Senj County, Zadar County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5249,7 +5249,7 @@
     "svspc": "SV",
     "region": "Hvar",
     "districts": "Split-Dalmatia County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5259,7 +5259,7 @@
     "svspc": "SV",
     "region": "Jasenak, Ogulin",
     "districts": "Primorje-Gorski Kotar County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5269,7 +5269,7 @@
     "svspc": "SV",
     "region": "Jasenovac, Sisak-Moslavina County",
     "districts": "Sisak-Moslavina County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5279,7 +5279,7 @@
     "svspc": "SV",
     "region": "Karlovac",
     "districts": "Karlovac County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5289,7 +5289,7 @@
     "svspc": "SV",
     "region": "Knin",
     "districts": "Šibenik-Knin County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5299,7 +5299,7 @@
     "svspc": "SV",
     "region": "Komiža",
     "districts": "Split-Dalmatia County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5309,7 +5309,7 @@
     "svspc": "SV",
     "region": "Koprivnica",
     "districts": "Koprivnica-Križevci Count",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5319,7 +5319,7 @@
     "svspc": "SV",
     "region": "Kornati",
     "districts": "Šibenik-Knin County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5329,7 +5329,7 @@
     "svspc": "SV",
     "region": "Križevci",
     "districts": "Zagreb County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5339,7 +5339,7 @@
     "svspc": "SV",
     "region": "Krk",
     "districts": "Primorje-Gorski Kotar County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5349,7 +5349,7 @@
     "svspc": "SV",
     "region": "Kutina",
     "districts": "Bjelovar-Bilogora County, Sisak-Moslavina County, Bjelovar-Bilogora County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5359,7 +5359,7 @@
     "svspc": "SV",
     "region": "Makarska",
     "districts": "Split-Dalmatia County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5369,7 +5369,7 @@
     "svspc": "SV",
     "region": "Mali Losinj",
     "districts": "Primorje-Gorski Kotar County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5379,7 +5379,7 @@
     "svspc": "SV",
     "region": "Metković",
     "districts": "Dubrovnik-Neretva County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5389,7 +5389,7 @@
     "svspc": "SV",
     "region": "Novalja",
     "districts": "Lika-Senj County, Primorje-Gorski Kotar County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5399,7 +5399,7 @@
     "svspc": "SV",
     "region": "Ogulin",
     "districts": "Karlovac County, Primorje-Gorski Kotar County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5409,7 +5409,7 @@
     "svspc": "SV",
     "region": "Orahovica",
     "districts": "Osijek-Baranja County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5419,7 +5419,7 @@
     "svspc": "SV",
     "region": "Osijek",
     "districts": "Osijek-Baranja County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5429,7 +5429,7 @@
     "svspc": "SV",
     "region": "Pag",
     "districts": "Zadar County, Lika-Senj County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5439,7 +5439,7 @@
     "svspc": "SV",
     "region": "Pakrac",
     "districts": "Požega-Slavonia County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5449,7 +5449,7 @@
     "svspc": "SV",
     "region": "Pazin",
     "districts": "Istria County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5459,7 +5459,7 @@
     "svspc": "SV",
     "region": "Petrinja",
     "districts": "Sisak-Moslavina County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5469,7 +5469,7 @@
     "svspc": "SV",
     "region": "Pitomača",
     "districts": "Koprivnica-Križevci County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5479,7 +5479,7 @@
     "svspc": "SV",
     "region": "Plavno, Croatia",
     "districts": "Zadar County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5489,7 +5489,7 @@
     "svspc": "SV",
     "region": "Poreč",
     "districts": "Istria County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5499,7 +5499,7 @@
     "svspc": "SV",
     "region": "Požega",
     "districts": "Požega-Slavonia County, Brod-Posavina County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5509,7 +5509,7 @@
     "svspc": "SV",
     "region": "Pula",
     "districts": "Istria County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5519,7 +5519,7 @@
     "svspc": "SV",
     "region": "Rijeka",
     "districts": "Primorje-Gorski Kotar County, Istria County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5529,7 +5529,7 @@
     "svspc": "SV",
     "region": "Rovinj",
     "districts": "Istria County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5539,7 +5539,7 @@
     "svspc": "SV",
     "region": "Saborsko",
     "districts": "Lika-Senj County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5549,7 +5549,7 @@
     "svspc": "SV",
     "region": "Sali, Croatia",
     "districts": "Zadar County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5559,7 +5559,7 @@
     "svspc": "SV",
     "region": "Šibenik",
     "districts": "Šibenik-Knin County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5569,7 +5569,7 @@
     "svspc": "SV",
     "region": "Silba",
     "districts": "Zadar County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5579,7 +5579,7 @@
     "svspc": "SV",
     "region": "Sinj",
     "districts": "Split-Dalmatia",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5589,7 +5589,7 @@
     "svspc": "SV",
     "region": "Sisak",
     "districts": "Sisak-Moslavina County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5599,7 +5599,7 @@
     "svspc": "SV",
     "region": "Slatina",
     "districts": "Virovitica-Podravina County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5609,7 +5609,7 @@
     "svspc": "SV",
     "region": "Slavonski Brod",
     "districts": "Brod-Posavina County, Osijek-Baranja County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5619,7 +5619,7 @@
     "svspc": "SV",
     "region": "Slunj",
     "districts": "Karlovac County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5629,7 +5629,7 @@
     "svspc": "SV",
     "region": "Sošice",
     "districts": "Karlovac County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5639,7 +5639,7 @@
     "svspc": "SV",
     "region": "Split",
     "districts": "Split-Dalmatia County, Šibenik-Knin County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5649,7 +5649,7 @@
     "svspc": "SV",
     "region": "Trogir",
     "districts": "Split-Dalmatia County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5659,7 +5659,7 @@
     "svspc": "SV",
     "region": "Unije",
     "districts": "Primorje-Gorski Kotar County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5669,7 +5669,7 @@
     "svspc": "SV",
     "region": "Valpovo",
     "districts": "Osijek-Baranja County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5679,7 +5679,7 @@
     "svspc": "SV",
     "region": "Varaždin",
     "districts": "Varaždin County, Međimurje County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5689,7 +5689,7 @@
     "svspc": "SV",
     "region": "Vinišće",
     "districts": "Split-Dalmatia County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5699,7 +5699,7 @@
     "svspc": "SV",
     "region": "Vinkovci",
     "districts": "Osijek-Baranja County, Vukovar-Srijem County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5709,7 +5709,7 @@
     "svspc": "SV",
     "region": "Vir",
     "districts": "Zadar County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5719,7 +5719,7 @@
     "svspc": "SV",
     "region": "Virovitica",
     "districts": "Bjelovar-Bilogora County, Virovitica-Podravina County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5729,7 +5729,7 @@
     "svspc": "SV",
     "region": "Vis",
     "districts": "Split-Dalmatia County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5739,7 +5739,7 @@
     "svspc": "SV",
     "region": "Vodice",
     "districts": "Šibenik-Knin County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5749,7 +5749,7 @@
     "svspc": "SV",
     "region": "Vukovar",
     "districts": "Vukovar-Srijem County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5759,7 +5759,7 @@
     "svspc": "SV",
     "region": "Zabok",
     "districts": "Krapina-Zagorje County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5769,7 +5769,7 @@
     "svspc": "SV",
     "region": "Zadar",
     "districts": "Zadar County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5779,7 +5779,7 @@
     "svspc": "SV",
     "region": "Zagreb",
     "districts": "Varaždin County, Zagreb County, Krapina-Zagorje County, Varaždin County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5789,7 +5789,7 @@
     "svspc": "SV",
     "region": "Zmajevac",
     "districts": "Osijek-Baranja County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5799,7 +5799,7 @@
     "svspc": "SV",
     "region": "Županja",
     "districts": "Vukovar-Srijem County",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5809,7 +5809,7 @@
     "svspc": "SV",
     "region": "Istria",
     "districts": "Pazin, Pula, Poreč",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5819,7 +5819,7 @@
     "svspc": "SV",
     "region": "Slavonia",
     "districts": "Brod-Posavina, Osijek-Baranja, Požega-Slavonia, Virovitica-Podravina, Vukovar-Syrmia",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5829,7 +5829,7 @@
     "svspc": "SV",
     "region": "Dalmatia",
     "districts": "Split, Šibenik, Zadar, Dubrovnik",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5839,7 +5839,7 @@
     "svspc": "SV",
     "region": "Croatia proper",
     "districts": "Zagreb, Lika, Gorski Kotar, Zagorje, Međimurje, the Croatian Littoral, Podravina, Posavina, Kordun, Banovina, Prigorje, Turopolje, Moslavina, Žumberak",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5849,7 +5849,7 @@
     "svspc": "SV",
     "region": "Bjelovar-Bilogora",
     "districts": "Bjelovar, Daruvar, Čazma, Garešnica",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5859,7 +5859,7 @@
     "svspc": "SV",
     "region": "Brod-Posavina",
     "districts": "Slavonski Brod, Nova Gradiška",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5869,7 +5869,7 @@
     "svspc": "SV",
     "region": "Dubrovnik-Neretva",
     "districts": "Dubrovnik, Metković",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5879,7 +5879,7 @@
     "svspc": "SV",
     "region": "Karlovac",
     "districts": "Ogulin, Karlovac, Duga Resa",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5889,7 +5889,7 @@
     "svspc": "SV",
     "region": "Split-Dalmatia",
     "districts": "Hvar, Split, Kaštela, Sinj, Omiš, Trogir",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5899,7 +5899,7 @@
     "svspc": "SV",
     "region": "Lika-Senj",
     "districts": "Senj, Gospic, Otočac",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5909,7 +5909,7 @@
     "svspc": "SV",
     "region": "Varaždin",
     "districts": "Varaždin",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5919,7 +5919,7 @@
     "svspc": "SV",
     "region": "Osijek-Baranja",
     "districts": "Osijek, Đakovo, Beli Manastir",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5929,7 +5929,7 @@
     "svspc": "SV",
     "region": "Primorje-Gorski Kotar",
     "districts": "Rijeka",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5939,7 +5939,7 @@
     "svspc": "SV",
     "region": "Koprivnica-Križevci",
     "districts": "Koprivnica",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5949,7 +5949,7 @@
     "svspc": "SV",
     "region": "Krapina-Zagorje",
     "districts": "Krapina",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5959,7 +5959,7 @@
     "svspc": "SV",
     "region": "Međimurje",
     "districts": "Čakovec",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5969,7 +5969,7 @@
     "svspc": "SV",
     "region": "Požega-Slavonia",
     "districts": "Požega",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5979,7 +5979,7 @@
     "svspc": "SV",
     "region": "Šibenik-Knin",
     "districts": "Šibenik, Knin",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5989,7 +5989,7 @@
     "svspc": "SV",
     "region": "Sisak-Moslavina",
     "districts": "Sisak",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -5999,7 +5999,7 @@
     "svspc": "SV",
     "region": "Virovitica-Podravina",
     "districts": "Slatina, Orahovica, Virovitica",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -6009,7 +6009,7 @@
     "svspc": "SV",
     "region": "Vukovar-Srijem",
     "districts": "Vukovar, Vinkovci",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -6019,7 +6019,7 @@
     "svspc": "SV",
     "region": "Zadar",
     "districts": "Zadar, Benkovac, Bibinje, Biograd, Nin, Obrovac and Pag.",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -6029,7 +6029,7 @@
     "svspc": "SV",
     "region": "Zagreb county",
     "districts": "Zaprešić, Samobor, Velika Gorica",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -6039,7 +6039,7 @@
     "svspc": "SV",
     "region": "Zagreb",
     "districts": "Zagreb city",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-24T07:00:00.000Z",
     "dateend": "2026-10-15T07:00:00.000Z"
   },
@@ -6074,7 +6074,7 @@
     "districts": "Samarinda, Tenggarong, Bontang, Nunukan, Rantau Panjang, Tanjungndereb",
     "publish": "Yes",
     "datestart": "2026-03-01T08:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-30T08:00:00.000Z"
   },
   {
     "country": "Indonesia",
@@ -6084,7 +6084,7 @@
     "districts": "Sampit, Palangkaraya, Pangkalan Bun",
     "publish": "Yes",
     "datestart": "2026-01-02T08:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-30T08:00:00.000Z"
   },
   {
     "country": "Indonesia",
@@ -6094,7 +6094,7 @@
     "districts": "Balikpapan, Banjarmasin, Pelaihari, Longkali",
     "publish": "Yes",
     "datestart": "2026-01-02T08:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-30T08:00:00.000Z"
   },
   {
     "country": "Indonesia",
@@ -6174,7 +6174,7 @@
     "districts": "Lubuktarantang, Dharmasraya, Padang, Bnegkulu",
     "publish": "Yes",
     "datestart": "2026-01-02T08:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-30T08:00:00.000Z"
   },
   {
     "country": "Indonesia",
@@ -6184,7 +6184,7 @@
     "districts": "Palembang, Jambi, Plaju, Bukit Siguntang, Sungai Gerong, Talangbetoetoe, Prabumulih",
     "publish": "Yes",
     "datestart": "2026-01-02T08:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-30T08:00:00.000Z"
   },
   {
     "country": "Indonesia",
@@ -6214,7 +6214,7 @@
     "districts": "South Tangerang, Tangerang, Balaraja, Kotabumi",
     "publish": "Yes",
     "datestart": "2026-01-02T08:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-30T08:00:00.000Z"
   },
   {
     "country": "Indonesia",
@@ -6234,7 +6234,7 @@
     "districts": "Temanggung, Banjarnegara, Purbalingga, Purwokerto, Klaten, Boyolali, Demak, Sragen, Magelang, Blora, Cilacap, Pekalongan,",
     "publish": "Yes",
     "datestart": "2026-01-02T08:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-30T08:00:00.000Z"
   },
   {
     "country": "Indonesia",
@@ -6264,7 +6264,7 @@
     "districts": "Flores, Sumba, Rote, Timoe, Kupang",
     "publish": "Yes",
     "datestart": "2026-05-01T07:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-30T08:00:00.000Z"
   },
   {
     "country": "Indonesia",
@@ -6274,7 +6274,7 @@
     "districts": "Sumbawa, Badjo, Bima, Dompu",
     "publish": "Yes",
     "datestart": "2026-05-01T07:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-30T08:00:00.000Z"
   },
   {
     "country": "Ireland",
@@ -6282,7 +6282,7 @@
     "svspc": "SV",
     "region": "Carlow",
     "districts": "Carlow",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6292,7 +6292,7 @@
     "svspc": "SV",
     "region": "Cavan",
     "districts": "Cavan",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6302,7 +6302,7 @@
     "svspc": "SV",
     "region": "Clare",
     "districts": "Ennis",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6312,7 +6312,7 @@
     "svspc": "SV",
     "region": "Cork",
     "districts": "Cork",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6322,7 +6322,7 @@
     "svspc": "SV",
     "region": "Donnegal",
     "districts": "Lifford, Letterkenny",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6332,7 +6332,7 @@
     "svspc": "SV",
     "region": "Dublin",
     "districts": "Dublin",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6342,7 +6342,7 @@
     "svspc": "SV",
     "region": "Galway",
     "districts": "Galway",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6352,7 +6352,7 @@
     "svspc": "SV",
     "region": "Kerry",
     "districts": "Tralee",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6362,7 +6362,7 @@
     "svspc": "SV",
     "region": "Kildare",
     "districts": "Naas, Newbridge",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6372,7 +6372,7 @@
     "svspc": "SV",
     "region": "Kilkenny",
     "districts": "Kilkenny",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6382,7 +6382,7 @@
     "svspc": "SV",
     "region": "Laois",
     "districts": "Portlaoise",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6392,7 +6392,7 @@
     "svspc": "SV",
     "region": "Leitrim",
     "districts": "Carrick-on-Shannon",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6402,7 +6402,7 @@
     "svspc": "SV",
     "region": "Limerick",
     "districts": "Limerick",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6412,7 +6412,7 @@
     "svspc": "SV",
     "region": "Longford",
     "districts": "Longford",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6422,7 +6422,7 @@
     "svspc": "SV",
     "region": "Louth",
     "districts": "Dundalk, Drogheda",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6432,7 +6432,7 @@
     "svspc": "SV",
     "region": "Mayo",
     "districts": "Castlebar",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6442,7 +6442,7 @@
     "svspc": "SV",
     "region": "Meath",
     "districts": "Navan",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6452,7 +6452,7 @@
     "svspc": "SV",
     "region": "Monaghan",
     "districts": "Monaghan",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6462,7 +6462,7 @@
     "svspc": "SV",
     "region": "Offaly",
     "districts": "Tullamore",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6472,7 +6472,7 @@
     "svspc": "SV",
     "region": "Roscommon",
     "districts": "Roscommon",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6482,7 +6482,7 @@
     "svspc": "SV",
     "region": "Sligo",
     "districts": "Sligo",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6492,7 +6492,7 @@
     "svspc": "SV",
     "region": "Tipperary",
     "districts": "Nenagh, Clonmel",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6502,7 +6502,7 @@
     "svspc": "SV",
     "region": "Waterford",
     "districts": "Waterford",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6512,7 +6512,7 @@
     "svspc": "SV",
     "region": "Westmeath",
     "districts": "Mullingar, Athlone",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6522,7 +6522,7 @@
     "svspc": "SV",
     "region": "Wexford",
     "districts": "Wexford",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6532,7 +6532,7 @@
     "svspc": "SV",
     "region": "Wicklow",
     "districts": "Wicklow, Bray",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -6542,7 +6542,7 @@
     "svspc": "SV",
     "region": "Connacht",
     "districts": "Galway",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-23T07:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -7564,7 +7564,7 @@
     "svspc": "SV",
     "region": "Riga",
     "districts": "Riga, Rumbula, Ķekava, Salaspils, Babīte",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-08T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7574,7 +7574,7 @@
     "svspc": "SV",
     "region": "Kurzeme",
     "districts": "Liepāja",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-08T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7584,7 +7584,7 @@
     "svspc": "SV",
     "region": "Latgale",
     "districts": "Varakļāni, Dricāni, Pērtnieki, Rogovka, Atašiene, Jekabpils, Līvāni",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-08T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7594,7 +7594,7 @@
     "svspc": "SV",
     "region": "Zemgale",
     "districts": "Jelgava, Dobele, Kuldīga, Saldus, Tukuma",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-08T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7604,7 +7604,7 @@
     "svspc": "SV",
     "region": "Vidzeme",
     "districts": "Valmiera, Alūksne, Krāslava",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-08T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7614,7 +7614,7 @@
     "svspc": "SV",
     "region": "Ventspils",
     "districts": "Ventspils, Ance, Dundaga, Tārgale, Piltene, Ugāle, Kuldīga",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-08T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7630,7 +7630,7 @@
     "svspc": "SV",
     "region": "Utena County",
     "districts": "Dusetos, Zarasai, Bekelniškė",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7640,7 +7640,7 @@
     "svspc": "SV",
     "region": "Panevėžys County",
     "districts": "Panevėžys, Molainiai, Velžys, Upytė, Naujamiestis",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7650,7 +7650,7 @@
     "svspc": "SV",
     "region": "Vilnius County",
     "districts": "Vilnius",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7660,7 +7660,7 @@
     "svspc": "SV",
     "region": "Šiauliai",
     "districts": "Joniškis",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7670,7 +7670,7 @@
     "svspc": "SV",
     "region": "Tauragė County , Marijampolė county",
     "districts": "Kryžkalnis, Skaudvilė, Kazlų Rūda, Marijampolė, Vilkaviškis",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7680,7 +7680,7 @@
     "svspc": "SV",
     "region": "Šiauliai County",
     "districts": "Maliai, Kuršėnai, Gruzdžiai",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7690,7 +7690,7 @@
     "svspc": "SV",
     "region": "Klaipėda County",
     "districts": "Klaipėda, Palanga, Plungė, Skuodas, Šilutė",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7700,7 +7700,7 @@
     "svspc": "SV",
     "region": "Marijampolė",
     "districts": "Marijampolė, Vilkaviškis",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7710,7 +7710,7 @@
     "svspc": "SV",
     "region": "Telšiai County",
     "districts": "Mažeikiai, Plungė, Telšiai",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7720,7 +7720,7 @@
     "svspc": "SV",
     "region": "Utena County",
     "districts": "Daugailiai, Aliai",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7730,7 +7730,7 @@
     "svspc": "SV",
     "region": "Panevėžys",
     "districts": "Rokiškis",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7740,7 +7740,7 @@
     "svspc": "SV",
     "region": "Šiauliai County",
     "districts": "Radviliškis",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7750,7 +7750,7 @@
     "svspc": "SV",
     "region": "Tauragė",
     "districts": "Tauragė, Šilalė",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7760,7 +7760,7 @@
     "svspc": "SV",
     "region": "Utena",
     "districts": "Utena, Visaginas",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7770,7 +7770,7 @@
     "svspc": "SV",
     "region": "Alytus",
     "districts": "Alytus, Druskininkai, Marijampolė, Palanga",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7780,7 +7780,7 @@
     "svspc": "SV",
     "region": "Kaunas County",
     "districts": "Raseiniai, Garliava, Rumšiškės, Antakalnis, Kazlų Rūda",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -7790,7 +7790,7 @@
     "svspc": "SV",
     "region": "Luxembourg",
     "districts": "Luxembourg City, Diekirch, Clervaux, Redange, Echternach, Esch-sur-Alzette, Capellen, Grevenmacher, Remich, Mersch, Vianden, Wiltz",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-05-05T07:00:00.000Z",
     "dateend": "2026-07-01T07:00:00.000Z"
   },
@@ -8524,7 +8524,7 @@
     "svspc": "SV",
     "region": "Rogaland",
     "districts": "Stavanger, Sandnes, Haugesund, Bryne, Egersund, Sola, Karmøy, Sauda, Åkrehamn, Kopervik, Sirdal, Jørpeland, Randaberg, Bokn, Rennesøy, Hjelmeland, Kvitsøy, Skudeneshavn, Vikeså, Langevåg",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8534,7 +8534,7 @@
     "svspc": "SV",
     "region": "Agder",
     "districts": "Kristiansand, Arendal, Grimstad, Lillesand, Mandal, Flekkefjord, Vennesla, Risør, Froland, Birkeland, Evje, Lyngdal, Tvedestrand, Søgne, Åmli, Gjerstad, Iveland, Kvinesdal, Sirdal, Hovden",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8544,7 +8544,7 @@
     "svspc": "SV",
     "region": "Telemark",
     "districts": "Porsgrunn, Skien, Drangedal, Treungen, Kragero, Langesund, Stathelle, Dalen, Notodden",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8554,7 +8554,7 @@
     "svspc": "SV",
     "region": "Innlandet",
     "districts": "Hamar, Lillehammer, Gjøvik, Elverum, Kongsvinger, Brumunddal, Moelv, Raufoss, Fagernes, Trysil, Tynset, Otta, Vågåmo, Vinstra, Dokka, Rena, Gran, Alvdal, Lom, Skjåk",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8564,7 +8564,7 @@
     "svspc": "SV",
     "region": "Vestland",
     "districts": "Bergen, Førde, Florø, Måløy, Sogndal, Leikanger, Sandane, Nordfjordeid, Odda, Voss, Stord, Husnes, Rosendal, Øystese, Ulvik, Eidfjord, Stryn, Årdalstangen, Lærdal, Fosnavåg",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8574,7 +8574,7 @@
     "svspc": "SV",
     "region": "Trøndelag",
     "districts": "Trondheim, Steinkjer, Stjørdal, Levanger, Verdal, Namsos, Orkanger, Røros, Brekstad, Malvik, Melhus, Oppdal, Tydal, Meråker, Frosta, Inderøy, Snåsa, Rissa, Bjugn, Hitra",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8584,7 +8584,7 @@
     "svspc": "SV",
     "region": "Nordland",
     "districts": "Bodø, Narvik, Mo i Rana, Sandnessjøen, Mosjøen, Brønnøysund, Sortland, Svolvær, Leknes, Stokmarknes, Fauske, Rognan, Lødingen, Ørnes, Andenes, Ballangen, Kjøpsvik, Hamarøy, Røst, Værøy",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8594,7 +8594,7 @@
     "svspc": "SV",
     "region": "Troms",
     "districts": "Tromsø, Harstad, Finnsnes, Bardufoss, Setermoen, Sjøvegan, Skjervøy, Lyngseidet, Storslett, Sørreisa, Moen, Hansnes, Olderdalen, Burfjord, Nordkjosbotn, Botnhamn, Gryllefjord, Tennevoll, Straumsbukta, Vangsvik",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8604,7 +8604,7 @@
     "svspc": "SV",
     "region": "Finnmark",
     "districts": "Alta, Vadsø, Vardø, Hammerfest, Kirkenes, Honningsvåg, Lakselv, Kautokeino, Karasjok, Tana, Båtsfjord, Berlevåg, Mehamn, Kjøllefjord, Havøysund, Øksfjord, Skjånes, Kokelv, Nervei, Bugøynes",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8614,7 +8614,7 @@
     "svspc": "SV",
     "region": "Møre og Romsdal",
     "districts": "Ålesund, Molde, Kristiansund, Volda, Ørsta, Ulsteinvik, Fosnavåg, Hareid, Surnadal, Sunndalsøra, Elnesvågen, Midsund, Vestnes, Åndalsnes, Eidsvåg, Sykkylven, Stranda, Stordal, Giske, Rauma",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8624,7 +8624,7 @@
     "svspc": "SV",
     "region": "Akershus",
     "districts": "Oslo, Lillestrøm, Ski, Drøbak, Jessheim, Ås, Eidsvoll, Strømmen, Årnes, Kolbotn, Nittedal, Fetsund, Fet, Lørenskog, Kløfta, Nannestad, Gjerdrum, Sørumsand, Rælingen, Fjerdingby",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8634,7 +8634,7 @@
     "svspc": "SV",
     "region": "Sogn og Fjordane",
     "districts": "Førde, Flåm, Leikanger, Skei, Askvoll, Måløy",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8644,7 +8644,7 @@
     "svspc": "SV",
     "region": "Hordaland",
     "districts": "Bergen, Odda, Leirvik, Etne, Vossevangen, Osterøy",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8654,7 +8654,7 @@
     "svspc": "SV",
     "region": "Buskerud",
     "districts": "Drammen, Kongsberg, Noresund, Dagali, Åmot",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8664,7 +8664,7 @@
     "svspc": "SV",
     "region": "Hedmark",
     "districts": "Hamar, Elverum, Kongsvinger, Knapper, Flisa, Innbygda, Brumunddal, Tolga, Tynset",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8674,7 +8674,7 @@
     "svspc": "SV",
     "region": "Oppland",
     "districts": "Lillehammer, Dokka, Bagn, Brandbu, Fagernes",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8684,7 +8684,7 @@
     "svspc": "SV",
     "region": "Oslo",
     "districts": "Oslo",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8694,7 +8694,7 @@
     "svspc": "SV",
     "region": "Vestfold",
     "districts": "Sandefjord, Svarstad, Revetal, Tønsberg, Stokke, Nøtterøy, Sande",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -8704,7 +8704,7 @@
     "svspc": "SV",
     "region": "Østfold",
     "districts": "Fredrikstad, Halden, Sarpsborg, Rygge, Moss, Askim, Mysen, Spydeberg",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-29T07:00:00.000Z"
   },
@@ -9110,21 +9110,21 @@
     "country": "Philippines",
     "code": "PH",
     "svspc": "SV",
-    "region": "Calabarzon",
-    "districts": "Calauag",
+    "region": "Central Luzon",
+    "districts": "Porac",
     "publish": "Yes",
     "datestart": "2026-11-10T08:00:00.000Z",
-    "dateend": "2026-11-12T08:00:00.000Z"
+    "dateend": "2026-12-31T08:00:00.000Z"
   },
   {
     "country": "Philippines",
     "code": "PH",
     "svspc": "SV",
     "region": "Calabarzon",
-    "districts": "Nasugbu",
+    "districts": "San Pablo",
     "publish": "Yes",
     "datestart": "2026-11-09T08:00:00.000Z",
-    "dateend": "2026-11-16T08:00:00.000Z"
+    "dateend": "2026-12-31T08:00:00.000Z"
   },
   {
     "country": "Philippines",
@@ -9182,7 +9182,7 @@
     "svspc": "SV",
     "region": "kujawsko-pomorskie",
     "districts": "Bydgoszcz, Inowrocław, Nakło nad Notecią, Sępólno Krajeńskie, Żnin, Tuchola",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9192,7 +9192,7 @@
     "svspc": "SV",
     "region": "łódzkie",
     "districts": "Zduńska Wola, Sieradz, Buczek, Burzenin, Zelów, Łask",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9202,7 +9202,7 @@
     "svspc": "SV",
     "region": "śląskie",
     "districts": "Rybnik, Żory, Tychy, Dąbrowa Górnicza, Sosnowiec, Jastrzębie-Zdrój, Pszczyna, Skoczów",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9211,8 +9211,8 @@
     "code": "PL",
     "svspc": "SV",
     "region": "dolnośląskie",
-    "districts": "Wrocław, , Bolesławiec, Bielany Wrocławskie, Środa Śląska, Bolesławiec, Głogów, Polkowice",
-    "publish": "Yes",
+    "districts": "Wrocław, Bolesławiec, Bielany Wrocławskie, Środa Śląska, Bolesławiec, Głogów, Polkowice",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9222,7 +9222,7 @@
     "svspc": "SV",
     "region": "lubelskie",
     "districts": "Lublin, Chełm, Łęczna, Lubartów, Ostrów Lubelski, Zawieprzyce, Cyców, Hańsk Pierwszy",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9232,7 +9232,7 @@
     "svspc": "SV",
     "region": "lubuskie",
     "districts": "Nowa Sól, Żagań, Sława",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9242,7 +9242,7 @@
     "svspc": "SV",
     "region": "małopolskie",
     "districts": "Olkusz, Gorlice, Wadowice, Slomniki, Opatkowice, Proszowice, Wolbrom, Kalwaria Zebrzydowska",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9252,7 +9252,7 @@
     "svspc": "SV",
     "region": "mazowieckie",
     "districts": "Płock, Sochaczew, Żyrardów, Pułtusk, Grójec, Ostrołęka, Przasnysz, Mława",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9262,7 +9262,7 @@
     "svspc": "SV",
     "region": "opolskie",
     "districts": "Opole, Kędzierzyn-Koźle, Nysa, Brzeg, Kluczbork, Prudnik, Strzelce Opolskie, Krapkowice",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9272,7 +9272,7 @@
     "svspc": "SV",
     "region": "podkarpackie",
     "districts": "Sanok, Solina, Przemyśl, Cisna, Ustrzyki Dolne, Lutowiska",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9282,7 +9282,7 @@
     "svspc": "SV",
     "region": "podlaskie",
     "districts": "Suwałki, Sejny, Kalinowo, Suwalki, Dubowo Drugie",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9292,7 +9292,7 @@
     "svspc": "SV",
     "region": "pomorskie",
     "districts": "Chojnice, Kielpino, Szymbark, Sierakowice, Dziemiany, Kościerzyna, Tuchomie, Brusy, Bytów",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9302,7 +9302,7 @@
     "svspc": "SV",
     "region": "świętokrzyskie",
     "districts": "Kielce, Piekoszów, Łopuszno, Miedziana Góra, Radoszyce, Końskie, Stąporków, Skarżysko-Kamienna",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9312,7 +9312,7 @@
     "svspc": "SV",
     "region": "warmińsko-mazurskie",
     "districts": "Lidzbark Warmiński, Bisztynek, Łankiejmy, Sątopy-Samulewo",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9322,7 +9322,7 @@
     "svspc": "SV",
     "region": "wielkopolskie",
     "districts": "Poznań, Szamotuły, Wronki, Chrzypsko Wielkie, Pniewy",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9332,7 +9332,7 @@
     "svspc": "SV",
     "region": "zachodniopomorskie",
     "districts": "Łobez, Świdwin, Drawsko Pomorskie, Resko, Dobra",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-15T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -9342,7 +9342,7 @@
     "svspc": "SV",
     "region": "Madeira",
     "districts": "Calheta, Câmara de Lobos, Funchal (capital), Machico, Ponta do Sol, Porto Moniz, Porto Santo, Ribeira Brava, Santa Cruz, Santana, São Vicente",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9352,7 +9352,7 @@
     "svspc": "SV",
     "region": "Azores Island",
     "districts": "Angra do Heroísmo, Horta, Lagoa, Lajes das Flores, Lajes do Pico, Madalena, Nordeste, Ponta Delgada, Povoação, Praia da Vitória, Ribeira Grande, Santa Cruz da Graciosa, Santa Cruz das Flores, São Roque do Pico, Velas, Vila do Corvo, Vila do Porto, Vila Franca do Campo.",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9362,7 +9362,7 @@
     "svspc": "SV",
     "region": "Aveiro",
     "districts": "Águeda, Albergaria-a-Velha, Anadia, Arouca, Aveiro, Castelo de Paiva, Espinho, Estarreja, Ílhavo, Mealhada, Murtosa, Oliveira de Azeméis, Oliveira do Bairro, Ovar, Santa Maria da Feira, São João da Madeira, Sever do Vouga, Vagos, Vale de Cambra",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9372,7 +9372,7 @@
     "svspc": "SV",
     "region": "Beja",
     "districts": "Odemira, Aljustrel, Almodôvar, Alvito, Barrancos, Beja, Castro Verde, Cuba, Ferreira do Alentejo, Mértola, Moura, Ourique, Serpa, Vidigueira",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9382,7 +9382,7 @@
     "svspc": "SV",
     "region": "Braga",
     "districts": "Cabeceiras de Basto, Celorico de Basto, Fafe, Guimarães, Póvoa de Lanhoso, Vieira do Minho, Vila Nova de Famalicão, Vizela, Amares, Barcelos, Braga, Esposende, Terras de Bouro, Vila Verde",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9392,7 +9392,7 @@
     "svspc": "SV",
     "region": "Bragança",
     "districts": "Alfândega da Fé,Bragança,Carrazeda de Ansiães,Freixo de Espada à Cinta,Macedo de Cavaleiros,Miranda do Douro,Mirandela,Mogadouro,Moncorvo,Vila Flor,Vimioso,Vinhais",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9402,7 +9402,7 @@
     "svspc": "SV",
     "region": "Castelo Branco",
     "districts": "Belmonte, Castelo Branco, Covilhã, Fundão, Idanha-a-Nova, Oleiros, Penamacor, Proença-a-Nova, Sertã, Vila de Rei, Vila Velha de Ródão",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9412,7 +9412,7 @@
     "svspc": "SV",
     "region": "Coimbra",
     "districts": "Arganil,Cantanhede,Coimbra,Condeixa-a-Nova,Figueira da Foz,Góis,Lousã,Mira,Miranda do Corvo,Montemor-o-Velho,Oliveira do Hospital,Pampilhosa da Serra,Penacova,Penela,Soure,Tábua,Vila Nova de Poiares",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9422,7 +9422,7 @@
     "svspc": "SV",
     "region": "Évora",
     "districts": "Alandroal,Arraiolos,Borba,Estremoz,Évora,Montemor-o-Novo,Mora,Mourão,Olivença,Portel,Redondo,Reguengos de Monsaraz,Vendas Novas,Viana do Alentejo,Vila Viçosa",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9432,7 +9432,7 @@
     "svspc": "SV",
     "region": "Faro",
     "districts": "Albufeira,Faro,Lagoa,Lagos,Loulé,Olhão,Portimão,Quarteira (Loulé),Silves,Tavira,Vila Real de Santo António",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9442,7 +9442,7 @@
     "svspc": "SV",
     "region": "Guarda",
     "districts": "Gouveia, Guarda, Meda, Pinhel, Sabugal, Trancoso.",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9452,7 +9452,7 @@
     "svspc": "SV",
     "region": "Leiria",
     "districts": "Alcobaça,Caldas da Rainha,Leiria,Marinha Grande,Nazaré,Óbidos,Peniche,Pombal",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9462,7 +9462,7 @@
     "svspc": "SV",
     "region": "Lisbon",
     "districts": "Alenquer,Amadora,Arruda dos Vinhos,Azambuja,Cadaval,Cascais,Lisbon,Loures,Lourinhã,Mafra,Odivelas,Oeiras,Sintra,Sobral de Monte Agraço,Torres Vedras,Vila Franca de Xira",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9472,7 +9472,7 @@
     "svspc": "SV",
     "region": "Portalegre",
     "districts": "Alter do Chão,Arronches,Avis,Campo Maior,Castelo de Vide,Crato,Elvas,Fronteira,Gavião,Marvão,Monforte,Nisa,Ponte de Sor,Portalegre,Sousel,Summary of vot",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9482,7 +9482,7 @@
     "svspc": "SV",
     "region": "Porto",
     "districts": "Amarante,Baião,Felgueiras,Gondomar,Lousada,Maia,Marco de Canaveses,Matosinhos,Paços de Ferreira,Paredes,Penafiel,Porto,Póvoa de Varzim,Santo Tirso,Trofa,Valongo,Vila do Conde,Vila Nova de Gaia",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9492,7 +9492,7 @@
     "svspc": "SV",
     "region": "Santarém",
     "districts": "Abrantes,Alcanena,Almeirim,Alpiarça,Benavente,Cartaxo,Chamusca,Constância,Coruche,Entroncamento,Ferreira do Zêzere,Golegã,Mação,Ourém,Rio Maior,Salvaterra de Magos,Santarém,Sardoal,Tomar,Torres Novas,Vila Nova da Barquinha",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9502,7 +9502,7 @@
     "svspc": "SV",
     "region": "Setúbal",
     "districts": "Alcochete,Almada,Barreiro,Moita,Montijo,Palmela,Seixal,Sesimbra,Setúbal,Alcácer do Sal,Grândola,Santiago do Cacém,Sines",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9512,7 +9512,7 @@
     "svspc": "SV",
     "region": "Viana do Castelo",
     "districts": "Arcos de Valdevez,Caminha,Melgaço,Monção,Paredes de Coura,Ponte da Barca,Ponte de Lima,Valença,Viana do Castelo,Vila Nova de Cerveira",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9522,7 +9522,7 @@
     "svspc": "SV",
     "region": "Vila Real",
     "districts": "Alijó,Boticas,Chaves,Mesão Frio,Mondim de Basto,Montalegre,Murça,Peso da Régua,Ribeira de Pena,Sabrosa,Santa Marta de Penaguião,Valpaços,Vila Pouca de Aguiar, Vila Real",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -9532,7 +9532,7 @@
     "svspc": "SV",
     "region": "Viseu",
     "districts": "Armamar,Carregal do Sal,Castro Daire,Cinfães,Lamego,Mangualde,Moimenta da Beira,Mortágua,Nelas,Oliveira de Frades,Penalva do Castelo,Penedono,Resende,Santa Comba Dão,São João da Pesqueira,São Pedro do Sul,Sátão,Sernancelhe,Tabuaço,Tarouca,Tondela,Vila Nova de Paiva,Viseu,Vouzela",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-02-25T08:00:00.000Z",
     "dateend": "2026-11-06T08:00:00.000Z"
   },
@@ -10360,7 +10360,7 @@
     "code": "si",
     "region": "Pomurska",
     "districts": "Murska Sobota",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-02T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10369,7 +10369,7 @@
     "code": "si",
     "region": "Podravska",
     "districts": "Maribor",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10378,7 +10378,7 @@
     "code": "si",
     "region": "Koroška",
     "districts": "Slovenj Gradec",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10387,7 +10387,7 @@
     "code": "si",
     "region": "Savinjska",
     "districts": "Celje",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10396,7 +10396,7 @@
     "code": "si",
     "region": "Zasavska",
     "districts": "Trbovlje",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10405,7 +10405,7 @@
     "code": "si",
     "region": "Posavska",
     "districts": "Krško",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10414,7 +10414,7 @@
     "code": "si",
     "region": "Jugovzhodna Slovenija",
     "districts": "Novo Mesto",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10423,7 +10423,7 @@
     "code": "si",
     "region": "Primorsko-notranjska",
     "districts": "Postojna",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10432,7 +10432,7 @@
     "code": "si",
     "region": "Osrednjeslovenska",
     "districts": "Ljubljana",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10441,7 +10441,7 @@
     "code": "si",
     "region": "Gorenjska",
     "districts": "Kranj",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10450,7 +10450,7 @@
     "code": "si",
     "region": "Goriška",
     "districts": "Nova Gorica",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10459,7 +10459,7 @@
     "code": "si",
     "region": "Obalno-kraška",
     "districts": "Koper",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10469,7 +10469,7 @@
     "svspc": "SV",
     "region": "Osrednjeslovenska",
     "districts": "Ljubljana, Kamnik",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-02T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10479,7 +10479,7 @@
     "svspc": "SV",
     "region": "Podravska",
     "districts": "Maribor, Ptuj",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-02T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10489,7 +10489,7 @@
     "svspc": "SV",
     "region": "Gorenjska",
     "districts": "Kranj, Domžale, Kamnik",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-02T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10499,7 +10499,7 @@
     "svspc": "SV",
     "region": "Savinjska",
     "districts": "Celje, Velenje",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-02T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10509,7 +10509,7 @@
     "svspc": "SV",
     "region": "Pomurska",
     "districts": "Murska Sobota, Ljutomer",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-02T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10519,7 +10519,7 @@
     "svspc": "SV",
     "region": "Koroška",
     "districts": "Slovenj Gradec, Ravne na Koroškem",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-02T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10529,7 +10529,7 @@
     "svspc": "SV",
     "region": "Zasavska",
     "districts": "Trbovlje, Hrastnik, Zagorje ob Savi, Litija",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-02T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10539,7 +10539,7 @@
     "svspc": "SV",
     "region": "Posavska",
     "districts": "Krško, Brežice",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-02T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10549,7 +10549,7 @@
     "svspc": "SV",
     "region": "Jugovzhodna Slovenija",
     "districts": "Novo mesto, Kočevje",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-02T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10559,7 +10559,7 @@
     "svspc": "SV",
     "region": "Primorsko-notranjska",
     "districts": "Postojna, Ilirska Bistrica, Pivka, Bloke, Loška Dolina, Cerknica",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-02T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10569,7 +10569,7 @@
     "svspc": "SV",
     "region": "Goriška",
     "districts": "Nova Gorica",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-02T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10579,7 +10579,7 @@
     "svspc": "SV",
     "region": "Obalno-kraška",
     "districts": "Koper, Izola, Sežana",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-02T07:00:00.000Z",
     "dateend": "2026-09-16T07:00:00.000Z"
   },
@@ -10589,7 +10589,7 @@
     "svspc": "SV",
     "region": "Bratislava",
     "districts": "Bratislava",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-09T07:00:00.000Z",
     "dateend": "2026-08-05T07:00:00.000Z"
   },
@@ -10599,7 +10599,7 @@
     "svspc": "SV",
     "region": "Trnava",
     "districts": "Trnava, Skalica, Dunajská Streda, Senica",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-09T07:00:00.000Z",
     "dateend": "2026-08-05T07:00:00.000Z"
   },
@@ -10609,7 +10609,7 @@
     "svspc": "SV",
     "region": "Trenčín",
     "districts": "Trenčín, Bánovce nad Bebravou, Považská Bystrica",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-09T07:00:00.000Z",
     "dateend": "2026-08-05T07:00:00.000Z"
   },
@@ -10619,7 +10619,7 @@
     "svspc": "SV",
     "region": "Nitra",
     "districts": "Nitra",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-09T07:00:00.000Z",
     "dateend": "2026-08-05T07:00:00.000Z"
   },
@@ -10629,7 +10629,7 @@
     "svspc": "SV",
     "region": "Žilina",
     "districts": "Žilina, Bytča, Čadca",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-09T07:00:00.000Z",
     "dateend": "2026-08-05T07:00:00.000Z"
   },
@@ -10639,7 +10639,7 @@
     "svspc": "SV",
     "region": "Banská Bystrica",
     "districts": "Banská Bystrica, Banská Štiavnica",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-09T07:00:00.000Z",
     "dateend": "2026-08-05T07:00:00.000Z"
   },
@@ -10649,7 +10649,7 @@
     "svspc": "SV",
     "region": "Prešov",
     "districts": "Prešov",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-09T07:00:00.000Z",
     "dateend": "2026-08-05T07:00:00.000Z"
   },
@@ -10659,7 +10659,7 @@
     "svspc": "SV",
     "region": "Bratislava",
     "districts": "Bratislava",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-09T07:00:00.000Z",
     "dateend": "2026-08-05T07:00:00.000Z"
   },
@@ -10669,7 +10669,7 @@
     "svspc": "SV",
     "region": "Žilina",
     "districts": "Žilina, Bytča, Čadca, Ružomberok",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-09T07:00:00.000Z",
     "dateend": "2026-08-05T07:00:00.000Z"
   },
@@ -10679,7 +10679,7 @@
     "svspc": "SV",
     "region": "Banská Bystrica",
     "districts": "Banská Bystrica, Banská Štiavnica, Zvolen, Brezno",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-09T07:00:00.000Z",
     "dateend": "2026-08-05T07:00:00.000Z"
   },
@@ -10689,7 +10689,7 @@
     "svspc": "SV",
     "region": "Nitra",
     "districts": "Nitra, Šaľa, Nové Zámky, Levice, Komárno",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-09T07:00:00.000Z",
     "dateend": "2026-08-05T07:00:00.000Z"
   },
@@ -10699,7 +10699,7 @@
     "svspc": "SV",
     "region": "Košice",
     "districts": "Spišská Nová Ves, Rožňava, Gelnica, Michalovce",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-09T07:00:00.000Z",
     "dateend": "2026-08-05T07:00:00.000Z"
   },
@@ -10709,7 +10709,7 @@
     "svspc": "SV",
     "region": "Prešov",
     "districts": "Levoča, Kezmarok, Snina",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-09T07:00:00.000Z",
     "dateend": "2026-08-05T07:00:00.000Z"
   },
@@ -10819,7 +10819,7 @@
     "districts": "Stockholm, Solna, Sundbyberg, Täby, Nacka, Huddinge, Värmdö, Danderyd, Botkyrka, Lidingö, Haninge, Järfälla, Upplands Väsby, Vallentuna, Södertälje, Ekerö, Nynäshamn, Österåker, Tyresö, Skarpnäck",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10829,7 +10829,7 @@
     "districts": "Gothenburg, Borås, Skövde, Uddevalla, Alingsås, Partille, Kungälv, Trollhättan, Lerum, Stenungsund, Mölndal, Vänersborg, Lidköping, Åmål, Lerum, Tanumshede, Kungsbacka, Strömstad, Lysekil, Sävedalen",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10839,7 +10839,7 @@
     "districts": "Linköping, Norrköping, Motala, Finspång, Söderköping, Vadstena, Mjölby, Boxholm, Åtvidaberg, Valdemarsvik, Kinda, Söderköping, Mjölby, Åtvidaberg, Valdemarsvik, Ödeshög, Söderköping, Tranås, Ödeshög, Mantorp",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10849,7 +10849,7 @@
     "districts": "Malmö, Helsingborg, Lund, Kristianstad, Hässleholm, Ystad, Landskrona, Eslöv, Ängelholm, Simrishamn, Kävlinge, Staffanstorp, Trelleborg, Höör, Örkelljunga, Klippan, Perstorp, Svalöv, Sjöbo, Åstorp",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10859,7 +10859,7 @@
     "districts": "Jönköping, Huskvarna, Vetlanda, Nässjö, Värnamo, Mullsjö, Gislaved, Tranås, Eksjö, Anderstorp, Gränna, Sävsjö, Skillingaryd, Jönköping, Värnamo, Gislaved, Nässjö, Tranås, Habo, Tenhult",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10869,7 +10869,7 @@
     "districts": "Halmstad, Varberg, Kungsbacka, Falkenberg, Laholm, Hylte, Onsala, Vinberg, Särö, Trönninge, Veddige, Hyltebruk, Åsa, Torup, Källsjö, Oskarström, Steninge, Tvååker, Getinge, Slöinge",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10879,7 +10879,7 @@
     "districts": "Eskilstuna, Katrineholm, Nyköping, Strängnäs, Trosa, Gnesta, Oxelösund, Vingåker, Flen, Söderköping, Nyköping, Eskilstuna, Strängnäs, Trosa, Gnesta, Oxelösund, Vingåker, Flen, Katrineholm, Flen",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10889,7 +10889,7 @@
     "districts": "Karlstad, Arvika, Kristinehamn, Filipstad, Hagfors, Munkfors, Torsby, Sunne, Säffle, Kil, Ekshärad, Grums, Väse, Molkom, Filipstad, Arvika, Kristinehamn, Torsby, Sunne, Munkfors",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10899,7 +10899,7 @@
     "districts": "Uppsala, Enköping, Västerås, Sala, Bålsta, Knivsta, Tierp, Heby, Östhammar, Håbo, Sigtuna, Almunge, Örsundsbro, Gimo, Uppsala, Bälinge, Vänge, Hammarby, Sävja, Faringe",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10909,7 +10909,7 @@
     "districts": "Gävle, Hudiksvall, Bollnäs, Ljusdal, Söderhamn, Ockelbo, Sandviken, Nordanstig, Älvkarleby, Hofors, Lingbo, Arbrå, Edsbyn, Iggesund, Bergsjö, Hedesunda, Järvsö, Norrala, Ockelbo, Ljusdal",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10919,7 +10919,7 @@
     "districts": "Falun, Borlänge, Ludvika, Mora, Rättvik, Avesta, Hedemora, Säter, Orsa, Vansbro, Leksand, Gagnef, Malung, Mora, Borlänge, Ludvika, Rättvik, Avesta, Säter, Falun",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10929,7 +10929,7 @@
     "districts": "Växjö, Ljungby, Alvesta, Tingsryd, Markaryd, Älmhult, Älmhult, Uppvidinge, Lessebo, Moheda, Lammhult, Hovmantorp, Rottne, Braås, Växjö, Ljungby, Alvesta, Tingsryd, Markaryd",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10939,7 +10939,7 @@
     "districts": "Örebro, Karlskoga, Kumla, Hallsberg, Nora, Lekeberg, Askersund, Degerfors, Lindesberg, Örebro, Karlskoga, Kumla, Hallsberg, Nora, Lekeberg, Askersund, Degerfors, Lindesberg, Örebro, Kumla",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10949,7 +10949,7 @@
     "districts": "Västerås, Sala, Köping, Hallstahammar, Surahammar, Arboga, Fagersta, Västerås, Sala, Köping, Hallstahammar, Surahammar, Arboga, Fagersta, Västerås, Hallstahammar, Köping, Surahammar, Fagersta",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10959,7 +10959,7 @@
     "districts": "Visby, Slite, Roma, Hemse, Klintehamn, Fårö, Västergarn, Grogarn, Burs, Östergarn, Kräklingbo, Källunge, Burgsvik, Sproge, Ganthem, Halla, Lärbro, Själa, Väskinde, Lummelunda",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10969,7 +10969,7 @@
     "districts": "Luleå, Boden, Kiruna, Piteå, Haparanda, Gällivare, Kalix, Jokkmokk, Överkalix, Arjeplog, Övertorneå, Älvsbyn, Haparanda, Luleå, Boden, Kiruna, Piteå, Gällivare, Kalix, Jokkmokk",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10979,7 +10979,7 @@
     "districts": "Sundsvall, Härnösand, Örnsköldsvik, Kramfors, Sollefteå, Timrå, Ånge, Härnösand, Örnsköldsvik, Kramfors, Sollefteå, Sundsvall, Timrå, Ånge, Kramfors, Örnsköldsvik, Sollefteå, Timrå, Härnösand, Sundsvall",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10989,7 +10989,7 @@
     "districts": "Östersund, Krokom, Strömsund, Åre, Hammerdal, Svenstavik, Bräcke, Funäsdalen, Offerdal, Hede, Sveg, Krokom, Strömsund, Åre, Hammerdal, Svenstavik, Bräcke, Funäsdalen, Offerdal, Hede",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -10999,7 +10999,7 @@
     "districts": "Umeå, Skellefteå, Lycksele, Vilhelmina, Robertsfors, Bjurholm, Nordmaling, Åsele, Vännäs, Storuman, Dorotea, Malå, Norsjö, Sorsele, Bureå, Holmön, Sikeå, Sävar, Bjästa, Örnsköldsvik",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -11009,7 +11009,7 @@
     "districts": "Kalmar, Västervik, Oskarshamn, Nybro, Borgholm, Mörbylånga, Högsby, Öland, Färjestaden, Löttorp, Mönsterås, Lindsdal, Torsås, Hultsfred, Kristvallabrunn, Södra Vi, Tvärskog, Högsby, Alsterbro, Mörbylånga",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Sweden",
@@ -11019,7 +11019,7 @@
     "districts": "Karlskrona, Ronneby, Olofström, Sölvesborg, Mörrum, Listerby, Åryd, Hällaryd, Kallinge, Asarum, Tving, Lönsboda, Killeberg, Torhamn, Fridlevstad, Sölvesborg, Eringsboda, Bräkne-Hoby, Hoby, Tvinge",
     "publish": "Yes",
     "datestart": "2026-04-15T07:00:00.000Z",
-    "dateend": "2026-10-20T07:00:00.000Z"
+    "dateend": "2027-01-01T08:00:00.000Z"
   },
   {
     "country": "Switzerland",
@@ -11027,7 +11027,7 @@
     "svspc": "SV",
     "region": "Zürich",
     "districts": "Zürich, Winterthur, Uster, Wetzikon, Dübendorf, Dietikon, Affoltern am Albis, Schlieren, Horgen, Bülach",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11037,7 +11037,7 @@
     "svspc": "SV",
     "region": "Bern / Berne",
     "districts": "Bern, Biel/Bienne, Thun, Burgdorf, Langenthal, Interlaken, Olten, Neuchâtel, Fribourg.",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11047,7 +11047,7 @@
     "svspc": "SV",
     "region": "Lucerne",
     "districts": "Lucerne, Emmen, Sursee, Wolhusen, Hochdorf, Kriens, Hergiswil, Ebikon, Altdorf, Sarnen",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11057,7 +11057,7 @@
     "svspc": "SV",
     "region": "Uri",
     "districts": "Altdorf, Andermatt, Attinghausen, Bürglen, Erstfeld, Flüelen, Göschenen, Gurtnellen, Hospental, Isenthal, Realp, Schattdorf, Seedorf, Seelisberg, Silenen, Sisikon, Spiringen, Unterschächen, Wassen",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11067,7 +11067,7 @@
     "svspc": "SV",
     "region": "Schwyz",
     "districts": "Schwyz, Arth, Ingenbohl, Muotathal, Steinen, Sattel, Rothenthurm, Oberiberg, Unteriberg, Lauerz, Steinerberg, Morschach, Alpthal, Illgau, Riemenstalden, Gersau",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11077,7 +11077,7 @@
     "svspc": "SV",
     "region": "Obwalden",
     "districts": "Sarnen, Kerns, Alpnach, Sachseln, Engelberg, Giswil, Lungern, Stalden, Melchsee-Frutt, Grafenort, Alpnachstad",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11087,7 +11087,7 @@
     "svspc": "SV",
     "region": "Nidwalden",
     "districts": "Stans, Buochs, Beckenried, Ennetbürgen, Oberdorf, Wolfenschiessen",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11097,7 +11097,7 @@
     "svspc": "SV",
     "region": "Glarus",
     "districts": "Glarus, Glarus Nord, Glarus Süd",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11107,7 +11107,7 @@
     "svspc": "SV",
     "region": "Zug",
     "districts": "Zug, Baar, Cham, Menzingen, Risch, Steinhausen, Walchwil",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11117,7 +11117,7 @@
     "svspc": "SV",
     "region": "Fribourg",
     "districts": "Fribourg, Bulle, Murten, Morat, Payerne, Romont, Villars-sur-Glâne",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11127,7 +11127,7 @@
     "svspc": "SV",
     "region": "Solothurn",
     "districts": "Solothurn, Grenchen, Olten, Langenthal, Balsthal, Bettlach, Biberist, Derendingen, Grenchen Nord, Neuendorf, Oensingen",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11137,7 +11137,7 @@
     "svspc": "SV",
     "region": "Basel-Stadt",
     "districts": "Basel, Riehen, Bettingen",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11147,7 +11147,7 @@
     "svspc": "SV",
     "region": "Basel-Landschaft",
     "districts": "Liestal, Laufen, Sissach, Arlesheim, Pratteln, Muttenz, Binningen, Gelterkinden, Allschwil, Oberwil",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11157,7 +11157,7 @@
     "svspc": "SV",
     "region": "Schaffhausen",
     "districts": "Schaffhausen, Neuhausen am Rheinfall, Thayngen, Beringen, Stein am Rhein",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11167,7 +11167,7 @@
     "svspc": "SV",
     "region": "Appenzell Ausserrhoden",
     "districts": "Herisau, Trogen, Teufen, Gais, Urnäsch, Heiden, Appenzell, Lutzenberg, Rehetobel, Stein",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11177,7 +11177,7 @@
     "svspc": "SV",
     "region": "Appenzell Innerrhoden",
     "districts": "Appenzell, Schwende, Rüte, Schlatt-Haslen, Brülisau, Gonten, Oberegg",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11187,7 +11187,7 @@
     "svspc": "SV",
     "region": "St Gallen",
     "districts": "St. Gallen, Rorschach, Wil, Gossau, Buchs",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11197,7 +11197,7 @@
     "svspc": "SV",
     "region": "Graubünden",
     "districts": "Chur, Davos, St. Moritz, Bellinzona, Brig, Thusis, Ilanz, Domat/Ems, Samedan, Laax, Churwalden, Flims",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11207,7 +11207,7 @@
     "svspc": "SV",
     "region": "Aargau",
     "districts": "Aarau, Baden, Brugg, Wohlen, Bremgarten, Zofingen, Rheinfelden, Lenzburg, Wettingen, Neuenhof, Spreitenbach",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11217,7 +11217,7 @@
     "svspc": "SV",
     "region": "Thurgau",
     "districts": "Frauenfeld, Kreuzlingen, Arbon, Weinfelden, Romanshorn, Amriswil, Diessenhofen, Aadorf, Münchwilen, Sulgen, Wängi",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11227,7 +11227,7 @@
     "svspc": "SV",
     "region": "Ticino",
     "districts": "Lugano, Bellinzona, Locarno, Chiasso, Mendrisio, Biasca, Faido, Airolo, Riviera, Monte Carasso, Ascona",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11237,7 +11237,7 @@
     "svspc": "SV",
     "region": "Vaud",
     "districts": "Lausanne, Vevey, Yverdon-les-Bains, Nyon, Morges, Montreux, Bulle, Payerne, La Tour-de-Peilz, Aigle, Echallens",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11247,7 +11247,7 @@
     "svspc": "SV",
     "region": "Valais / Wallis",
     "districts": "Sion, Martigny, Monthey, Sierre, Brig-Glis",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11257,7 +11257,7 @@
     "svspc": "SV",
     "region": "Neuchâtel",
     "districts": "Neuchâtel, La Chaux-de-Fonds, Le Locle, Boudry, Yverdon-les-Bains",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11267,7 +11267,7 @@
     "svspc": "SV",
     "region": "Genève",
     "districts": "Geneva, Carouge, Vernier, Meyrin, Onex",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11277,7 +11277,7 @@
     "svspc": "SV",
     "region": "Jura",
     "districts": "Delémont, Porrentruy, Moutier, Franches-Montagnes, Bassecourt",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-10-30T07:00:00.000Z"
   },
@@ -11605,6 +11605,16 @@
     "country": "Taiwan",
     "code": "TW",
     "svspc": "SV",
+    "region": "Changhua",
+    "districts": "Chang Hua Shi",
+    "publish": "Yes",
+    "datestart": "2026-10-31T07:00:00.000Z",
+    "dateend": "2026-12-31T08:00:00.000Z"
+  },
+  {
+    "country": "Taiwan",
+    "code": "TW",
+    "svspc": "SV",
     "region": "Nantou County",
     "districts": "Zhang Liao Xiang, Shi Li Xiang, Yu Chi Xiang",
     "publish": "Yes",
@@ -11617,7 +11627,7 @@
     "svspc": "SV",
     "region": "Chaiyi County",
     "districts": "Dong Qu, Xi Qu",
-    "publish": "No",
+    "publish": "Yes",
     "datestart": "2026-09-29T07:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
   },
@@ -11760,7 +11770,7 @@
     "svspc": "SV",
     "region": "Greater London",
     "districts": "Greater London",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-02-20T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -11770,7 +11780,7 @@
     "svspc": "SV",
     "region": "South West",
     "districts": "Poole, Bornemouth, Dorset, Somerset, Torquay, Exeter, Plymouth, Newquay, Weymouth, Poole, Bristol, Bath, Swindon, Gloucester",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-02-20T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -11780,7 +11790,7 @@
     "svspc": "SV",
     "region": "South East",
     "districts": "Winchester, Basingstoke, Isle of Wight, Wiltshire, New Forest NP, Brighton, Eastbourne, Canterbury, Folkestone, Newhaven, Portsmouth, Oxford, Dover, Ramsgate, Crawley, Southampton, Maidstone, Rochester",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-02-20T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -11790,7 +11800,7 @@
     "svspc": "SV",
     "region": "East",
     "districts": "Lowestoft, Ipswich, Waltham Abbey, Cambridge, Norwich, Kings Lynn, Peterborough, Ely, Colchester, Braintree, Fakenham, Cromer, Chelmsford",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-02-20T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -11800,7 +11810,7 @@
     "svspc": "SV",
     "region": "Cornwall",
     "districts": "Penzance, Truro, St Austell, Redruth, Newquay, Padstow",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-02-20T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -11810,7 +11820,7 @@
     "svspc": "SV",
     "region": "North East",
     "districts": "Newcastle, Middlesbrough, Durham, Corbridge, Sunderland",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-02-20T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -11820,7 +11830,7 @@
     "svspc": "SV",
     "region": "North West",
     "districts": "Chester, Manchester, Liverpool, Blackpool, Kendal, Blackburn",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-02-20T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -11830,7 +11840,7 @@
     "svspc": "SV",
     "region": "Yorkshire and the Humber",
     "districts": "Leeds, York, Hull, Yorkshire Dales National Park",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-02-20T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -11840,7 +11850,7 @@
     "svspc": "SV",
     "region": "Wales",
     "districts": "Swansea, Cardiff, Newport, Llanelli",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-02-20T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -11850,7 +11860,7 @@
     "svspc": "SV",
     "region": "Scotland",
     "districts": "Glasgow, Edinburgh, Dumfries, Dundee, Inverness, Aberdeen, Forres, Shetland Islands, Orkney Islands, Isle of Skey, Isle of Mull, Lewis and Harris",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-02-20T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -11860,7 +11870,7 @@
     "svspc": "SV",
     "region": "East Midlands",
     "districts": "Derbyshire, Nottinghamshire, Leicestershire",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-02-20T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -11870,7 +11880,7 @@
     "svspc": "SV",
     "region": "West Midlands",
     "districts": "Stoke-on-trent, Wolverhampton, Coventry, Hereford, Shrewsbury, Worcester, Birmingham",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-02-20T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -11880,7 +11890,7 @@
     "svspc": "SV",
     "region": "Northern Ireland",
     "districts": "Belfast, Newry, Omagh, Moygashel, Muckamore",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-02-20T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -11890,7 +11900,7 @@
     "svspc": "SV",
     "region": "Isle of man",
     "districts": "Isle of man",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2025-07-01T07:00:00.000Z",
     "dateend": "2025-07-31T07:00:00.000Z"
   },
@@ -12558,7 +12568,7 @@
     "svspc": "SV",
     "region": "Благоевград",
     "districts": "Благоевград, Симитли, Кочериново,",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12568,7 +12578,7 @@
     "svspc": "SV",
     "region": "Бургас",
     "districts": "Бургас, Средец, Приморско, Ахтопол, Созопол, Царево, Синеморец, Малко Търново",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12578,7 +12588,7 @@
     "svspc": "SV",
     "region": "Варна",
     "districts": "Варна",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12588,7 +12598,7 @@
     "svspc": "SV",
     "region": "Велико Търново",
     "districts": "Велико Търново",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12598,7 +12608,7 @@
     "svspc": "SV",
     "region": "Видин",
     "districts": "Видин",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12608,7 +12618,7 @@
     "svspc": "SV",
     "region": "Враца",
     "districts": "Враца",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12618,7 +12628,7 @@
     "svspc": "SV",
     "region": "Габрово",
     "districts": "Севлиево",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12628,7 +12638,7 @@
     "svspc": "SV",
     "region": "Добрич",
     "districts": "Добрич",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12638,7 +12648,7 @@
     "svspc": "SV",
     "region": "Кърджали",
     "districts": "Ардино, Момчилград",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12648,7 +12658,7 @@
     "svspc": "SV",
     "region": "Кюстендил",
     "districts": "Кюстендил",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12658,7 +12668,7 @@
     "svspc": "SV",
     "region": "Ловеч",
     "districts": "Ловеч",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12668,7 +12678,7 @@
     "svspc": "SV",
     "region": "Монтана",
     "districts": "Монтана",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12678,7 +12688,7 @@
     "svspc": "SV",
     "region": "Пазарджик",
     "districts": "Пазарджик, Панагюрище, Велинград",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12688,7 +12698,7 @@
     "svspc": "SV",
     "region": "Перник",
     "districts": "Перник",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12698,7 +12708,7 @@
     "svspc": "SV",
     "region": "Плевен",
     "districts": "Плевен, Луковит",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12708,7 +12718,7 @@
     "svspc": "SV",
     "region": "Пловдив",
     "districts": "Пловдив, Хисаря, Асеновград",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12718,7 +12728,7 @@
     "svspc": "SV",
     "region": "Разград",
     "districts": "Разград",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12728,7 +12738,7 @@
     "svspc": "SV",
     "region": "Русе",
     "districts": "Русе",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12738,7 +12748,7 @@
     "svspc": "SV",
     "region": "Силистра",
     "districts": "Силистра",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12748,7 +12758,7 @@
     "svspc": "SV",
     "region": "Сливен",
     "districts": "Сливен",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12758,7 +12768,7 @@
     "svspc": "SV",
     "region": "Смолян",
     "districts": "Смолян, Рудозем, Мадан, Девин, Неделино",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12768,7 +12778,7 @@
     "svspc": "SV",
     "region": "София",
     "districts": "София",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12778,7 +12788,7 @@
     "svspc": "SV",
     "region": "Софийска",
     "districts": "Равно поле, Костинброд, Герман, Божурище, Панчарево, Бистрица, Владая, Елин Пелин, Нови Хан",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12788,7 +12798,7 @@
     "svspc": "SV",
     "region": "Стара Загора",
     "districts": "Стара Загора",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12798,7 +12808,7 @@
     "svspc": "SV",
     "region": "Търговище",
     "districts": "Търговище",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12808,7 +12818,7 @@
     "svspc": "SV",
     "region": "Хасково",
     "districts": "Хасково, Харманли, Свиленград",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12818,7 +12828,7 @@
     "svspc": "SV",
     "region": "Шумен",
     "districts": "Шумен",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
@@ -12828,7 +12838,7 @@
     "svspc": "SV",
     "region": "Ямбол",
     "districts": "Ямбол, Елхово",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-03-05T08:00:00.000Z",
     "dateend": "2026-10-31T07:00:00.000Z"
   },
