@@ -4079,7 +4079,7 @@
     "districts": "Hillerød, Copenhagen, Frederiksberg, Albertslund, Ballerup, Brøndby, Gentofte, Gladsaxe, Glostrup, Herlev, Hvidovre, Høje-Taastrup, Ishøj, Lyngby-Taarbæk, Rødovre, Vallensbæk.",
     "publish": "Yes",
     "datestart": "2026-04-01T07:00:00.000Z",
-    "dateend": "2026-12-01T08:00:00.000Z"
+    "dateend": "2026-10-21T07:00:00.000Z"
   },
   {
     "country": "Denmark",
@@ -4089,7 +4089,7 @@
     "districts": "Aarhus, Favrskov, Hedensted, Herning, Holstebro, Horsens, Ikast-Brande, Lemvig, Norddjurs, Odder, Randers, Ringkøbing-Skjern, Samsø, Silkeborg, Skanderborg, Skive, Struer, Syddjurs, Viborg.",
     "publish": "Yes",
     "datestart": "2026-04-01T07:00:00.000Z",
-    "dateend": "2026-12-01T08:00:00.000Z"
+    "dateend": "2026-10-21T07:00:00.000Z"
   },
   {
     "country": "Denmark",
@@ -4099,7 +4099,7 @@
     "districts": "Aars, Støvring, Hobro, Aalborg, Brønderslev, Frederikshavn, Hjørring, Jammerbugt, Læsø, Mariagerfjord, Morsø, Rebild, Thisted, Vesthimmerland",
     "publish": "Yes",
     "datestart": "2026-04-01T07:00:00.000Z",
-    "dateend": "2026-12-01T08:00:00.000Z"
+    "dateend": "2026-10-21T07:00:00.000Z"
   },
   {
     "country": "Denmark",
@@ -4109,7 +4109,7 @@
     "districts": "Ribe, Lugumkloster, Assens, Billund, Esbjerg, Fanø, Fredericia, Haderslev, Kerteminde, Kolding, Langeland, Middelfart, Nordfyn, Nyborg, Odense, Svendborg, Sønderborg, Tønder, Varde, Vejen, Vejle, Ærø.",
     "publish": "Yes",
     "datestart": "2026-04-01T07:00:00.000Z",
-    "dateend": "2026-12-01T08:00:00.000Z"
+    "dateend": "2026-10-21T07:00:00.000Z"
   },
   {
     "country": "Denmark",
@@ -4119,7 +4119,7 @@
     "districts": "Faxe, Greve, Guldborgsund, Holbæk, Kalundborg, Køge, Lejre, Lolland, Næstved, Odsherred, Ringsted, Roskilde, Slagelse, Solrød, Sorø, Stevns, Vordingborg.",
     "publish": "Yes",
     "datestart": "2026-04-01T07:00:00.000Z",
-    "dateend": "2026-12-01T08:00:00.000Z"
+    "dateend": "2026-10-21T07:00:00.000Z"
   },
   {
     "country": "Ecuador",
@@ -11940,7 +11940,7 @@
     "svspc": "SV",
     "region": "New Hampshire",
     "districts": "Rockingham, Strafford, Sullivan, Grafton, Coos, Carroll",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-04-01T07:00:00.000Z",
     "dateend": "2026-11-30T08:00:00.000Z"
   },
@@ -12012,7 +12012,7 @@
     "districts": "Kittson, Roseau, Marshall, Polk, Pennington, Red Lake, Mahnomen, Clay, Becker, Clearwater, Hubbard, Wadena, Otter Trail, Wilkin, Traverse, Big Stone, Chippewa, Swift, Stevens, Grant, Douglas, Pope, Kandiyohi, Stearns, Todd, Cass, Beltrami, Koochiching, St. Louis, Lake, Cook, Pipestone, Murray, Rock, Nobles, Jackson, Cottonwood, Brown, Watonwan, Martin, Blue Earth, Faribault, Nicollet, Le Sueur, Freeborn, Mower, Fillmore, Olmsted, Dodge, Winona, Dakota, Hennepin, Ramset, Washington, Chisago, Anoka, Isanti, Sherburne, Houston",
     "publish": "Yes",
     "datestart": "2026-04-01T07:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-31T08:00:00.000Z"
   },
   {
     "country": "United States",
@@ -12032,7 +12032,7 @@
     "districts": "St. Croix, Pierce, Dunn, Pepin, Barron, Rusk, Chippewa, Eau Claire, Taylor, Clark, Jackson, La Crosse, Monroe, Vilas, Forest, Oneida, Lincoln, Langlade, Marathon, Menominee, Shawano, Waupaca, Portage, Oconto, Outagamie, Brown, Winnebago, Calumet, Manitowoc, Fond Du Lac, Shebogan, Dodge, Washington, Ozaukee, Jefferson, Waukesha, Milwaukee, Walworth, Racine, Kenosha, Rock, Green, Dane, Grant, Lafayette, Iowa, Crawford, Richland, Sauk, Juneau, Adams, Monroe",
     "publish": "Yes",
     "datestart": "2026-04-01T07:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-31T08:00:00.000Z"
   },
   {
     "country": "United States",
@@ -12080,7 +12080,7 @@
     "svspc": "SV",
     "region": "Connecticut",
     "districts": "Newhaven, Fairfield, Litchfield, Hartford, Middlesex, New London, Tolland, Windham, Norwich",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-05-01T07:00:00.000Z",
     "dateend": "2026-11-30T08:00:00.000Z"
   },
@@ -12100,7 +12100,7 @@
     "svspc": "SV",
     "region": "Massachusetts",
     "districts": "Essex, Middlesex, Suffolk, Norfolk, Barnstable, Plymouth",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-05-01T07:00:00.000Z",
     "dateend": "2026-11-30T08:00:00.000Z"
   },
@@ -12112,7 +12112,7 @@
     "districts": "Wexford, Manistee, Mason, Lake, Osceola, Oceana, Newaygo, Muskegon, Ottawa, Kent, Allegan, Calhoun, Eaton, Ingham, Jackson, Branch, Hillsdale, Lenawee, Clinton, Gratiot, Saginaw, Shiawassee, Genesee, Oakland, Wayne, Macomb, Tuscola, Sanilac, Huron, St. Clair, Arenac, Iosco, Ogemaw, Roscommon, Clare, Gladwin, Missaukee, Oscoda, Alcona, Montmorency, Alpena, Presque Isle, Cheboygan, Emmet, Charlevoix, Otsego, Mackinac, Chippewa, Luce, Alger, Schoolcraft, Keweenaw, Houghton, Baraga, Ontonagon, Gogebic, Iron, Dickinson, Marquette",
     "publish": "Yes",
     "datestart": "2026-04-01T07:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-31T08:00:00.000Z"
   },
   {
     "country": "United States",
@@ -12122,7 +12122,7 @@
     "districts": "Warren, Hunterdon, Mercer, Morris, Sussex, Middlesex, Monmouth, Union, Essex, Bergen, Hudson",
     "publish": "Yes",
     "datestart": "2026-03-01T08:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-31T08:00:00.000Z"
   },
   {
     "country": "United States",
@@ -12132,7 +12132,7 @@
     "districts": "Suffolk, Nassau, Kings, Richmond, New York, Queens, Bronx, Westchester, Rockland, Sullivan, Delaware, Ulster, Greene, Orange, Schoharie, Otsego, Montgomery, Herkimer, Fulton, Tompkins, Cortland, Broome, Tioga, Schuyler, Allegany, Cattaraugus, Chautauqua, Erie, Wyoming, Genesee, Orleans, Monroe, Livingston, Ontario, Seneca, Wayne, St. Lawrence, Jefferson, Franklin, Lewis, Oneida, Hamilton",
     "publish": "Yes",
     "datestart": "2026-03-23T07:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-31T08:00:00.000Z"
   },
   {
     "country": "United States",
@@ -12142,7 +12142,7 @@
     "districts": "Lawrence, Scioto, Gallia, Jackson, Adams, Pike, Brown, Highland, Clermont, Hamilton, Butler, Warren, Clinton, Fayette, Ross, Pickaway, Madison, Franklin, Preble, Montgomery, Darke, Miami, Shelby, Greene, Clark, Champaign, Logan, Mercer, Auglaize, Williams, Defiance, Henry, Fulton, Lucas, Wood, Ottawa, Sanduasky, Seneca, Hancock, Wyandot, Crawford, Erie, Huron, Richland, Ashland, Lorain, Medina, Wayne, Cuyahoga, Geauga, Lake, Ashtabula, Trumbull, Portage, Mahoning, Columbiana, Stark, Carroll, Holmes, Putnam, Allen, Vinton",
     "publish": "Yes",
     "datestart": "2026-03-01T08:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-31T08:00:00.000Z"
   },
   {
     "country": "United States",
@@ -12152,7 +12152,7 @@
     "districts": "Erie, Crawford, Mercer, Lawrence, Butler, Beaver, Allegheny, Venango, Warren, Forest, Clarion, Jefferson, Elk, McKean, Cameron, Potter, Clinton, Tioga, Lycoming, Wayne, Pike, Lehigh, Northampton, Bucks, Philadelphia, Montgomery, Delaware, Chester, Lancaster, York, Adams, Cumberland, Franklin, Somerset, Westmoreland, Fayette",
     "publish": "Yes",
     "datestart": "2026-03-01T08:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-31T08:00:00.000Z"
   },
   {
     "country": "United States",
@@ -12162,7 +12162,7 @@
     "districts": "Lee, Wise, Norton, Scott, Dickenson, Buchanan, Russell, Washington, Tazewell, Smyth, Bland, Wythe, Carroll, Giles, Radford, Pulaski, Grayson, Patrick, Floyd, Giles, Montgomery, Craig, Highland, Bath, Augusta, Rockingham, Harrisonburg, Shenandoah, Frederick, Worchester, Clarke, Warren, Rappahannock, Fauquier, Loudoun, Fairfax, Prince William, Isle of Wight, Surry, Sussex, Southampton, Newport News, Hampton, Poquoson, York, James City, Gloucester, New Kent, King William, King and Queen, Essex, Fredericksburg, Stafford, Spotsylvania, King George, Caroline",
     "publish": "Yes",
     "datestart": "2026-03-01T08:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-31T08:00:00.000Z"
   },
   {
     "country": "United States",
@@ -12282,7 +12282,7 @@
     "districts": "Wayne, Cabell, Lincoln, McDowell, Wyoming, Mercer, Raleigh, Summers, Pendleton, Randolph, Pocahontas, Webster, Upshur, Braxton, Clay, Kanawha, Nicholas, Berkley, Jefferson, Calhoun",
     "publish": "Yes",
     "datestart": "2026-03-01T08:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-31T08:00:00.000Z"
   },
   {
     "country": "United States",
@@ -12302,7 +12302,7 @@
     "districts": "Aurora, Beadle, Bennett, Bon Homme, Brookings, Brown, Brule, Buffalo, Butte, Campbell, Charles Mix, Clark, Clay, Codington, Corson, Custer, Davison, Day, Deuel, Dewey, Douglas, Edmunds, Fall River, Faulk, Grant, Gregory, Haakon, Hamlin, Hand, Hanson, Harding, Hughes, Hutchinson, Hyde, Jackson, Jerauld, Jones, Kingsbury, Lake, Lawrence, Lincoln, Lyman, Marshall, McCook, McPherson, Meade, Mellette, Miner, Minnehaha, Moody, Oglala Lakota, Pennington, Perkins, Potter, Roberts, Sanborn, Spink, Stanley, Sully, Todd, Tripp, Turner, Union, Walworth, Yankton, Ziebach, Aberdeen, Sioux Falls",
     "publish": "Yes",
     "datestart": "2026-06-01T07:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-31T08:00:00.000Z"
   },
   {
     "country": "United States",
@@ -12310,9 +12310,9 @@
     "svspc": "SV",
     "region": "Nevada",
     "districts": "Las Vegas, Reno, Humboldt, Washoe, Pershing, Lander, Eureka, Elko, White Pine, Storey, Carson City, Douglas, Lyon, Clark, Churchill",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-01-01T08:00:00.000Z",
-    "dateend": "2026-12-31T08:00:00.000Z"
+    "dateend": "2026-11-30T08:00:00.000Z"
   },
   {
     "country": "United States",
@@ -12352,7 +12352,7 @@
     "districts": "Lake, Porter, Newton, Jasper, Benton, Warren, LaPorte, Franklin, Fayette, Union, Wayne, Henry, Randolph, Delaware, Jay, Blackford, Madison, Hancock, Marion, Hamilton, Boone, Clinton, Tipton, Howard, Shelby, Johnson, Brown, Bartholomew, Jackson, Hendricks, Morgan, Lawrence, Monroe, Martin, Grant",
     "publish": "Yes",
     "datestart": "2026-02-01T08:00:00.000Z",
-    "dateend": "2026-11-30T08:00:00.000Z"
+    "dateend": "2026-12-31T08:00:00.000Z"
   },
   {
     "country": "United States",
@@ -12390,7 +12390,7 @@
     "svspc": "SV",
     "region": "Washington DC",
     "districts": "DC",
-    "publish": "Yes",
+    "publish": "No",
     "datestart": "2026-05-18T07:00:00.000Z",
     "dateend": "2026-11-30T08:00:00.000Z"
   },
