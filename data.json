@@ -6264,7 +6264,7 @@
     "districts": "Flores, Sumba, Rote, Timoe, Kupang",
     "publish": "Yes",
     "datestart": "2026-05-01T07:00:00.000Z",
-    "dateend": "2026-12-30T08:00:00.000Z"
+    "dateend": "2026-11-30T08:00:00.000Z"
   },
   {
     "country": "Indonesia",
@@ -6274,7 +6274,7 @@
     "districts": "Sumbawa, Badjo, Bima, Dompu",
     "publish": "Yes",
     "datestart": "2026-05-01T07:00:00.000Z",
-    "dateend": "2026-12-30T08:00:00.000Z"
+    "dateend": "2026-11-30T08:00:00.000Z"
   },
   {
     "country": "Ireland",
@@ -9111,10 +9111,10 @@
     "code": "PH",
     "svspc": "SV",
     "region": "Central Luzon",
-    "districts": "Porac",
+    "districts": "Capas",
     "publish": "Yes",
-    "datestart": "2026-11-10T08:00:00.000Z",
-    "dateend": "2026-12-31T08:00:00.000Z"
+    "datestart": "2026-12-07T08:00:00.000Z",
+    "dateend": "2026-12-19T08:00:00.000Z"
   },
   {
     "country": "Philippines",
@@ -9124,7 +9124,7 @@
     "districts": "San Pablo",
     "publish": "Yes",
     "datestart": "2026-11-09T08:00:00.000Z",
-    "dateend": "2026-12-31T08:00:00.000Z"
+    "dateend": "2026-12-12T08:00:00.000Z"
   },
   {
     "country": "Philippines",
@@ -11606,7 +11606,7 @@
     "code": "TW",
     "svspc": "SV",
     "region": "Changhua",
-    "districts": "Chang Hua Shi",
+    "districts": "Chang Hua Shi, Lu Kang Zhen",
     "publish": "Yes",
     "datestart": "2026-10-31T07:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
@@ -11625,8 +11625,18 @@
     "country": "Taiwan",
     "code": "TW",
     "svspc": "SV",
+    "region": "Yun Lin County",
+    "districts": "Kou Hu Xiang",
+    "publish": "Yes",
+    "datestart": "2026-11-29T08:00:00.000Z",
+    "dateend": "2026-12-31T08:00:00.000Z"
+  },
+  {
+    "country": "Taiwan",
+    "code": "TW",
+    "svspc": "SV",
     "region": "Chaiyi County",
-    "districts": "Dong Qu, Xi Qu",
+    "districts": "Dong Qu, Xi Qu, Tai Bao Shi",
     "publish": "Yes",
     "datestart": "2026-09-29T07:00:00.000Z",
     "dateend": "2026-12-31T08:00:00.000Z"
